@@ -1,36 +1,284 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+You’re **not broken** — GSAP syntax is just one of those things that evaporates from memory the moment you blink 😅
+So let’s fix that properly.
 
-## Getting Started
+Below is a **practical GSAP cheat sheet tailored for Next.js (App Router + React)**.
+No theory overload. Just **copy → paste → tweak**.
 
-First, run the development server:
+---
+
+# 🧠 GSAP Cheat Sheet for Next.js (React)
+
+## 0️⃣ Install & Setup (once)
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install gsap @gsap/react
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+```ts
+"use client";
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
+import { useRef } from "react";
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+gsap.registerPlugin(useGSAP);
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 1️⃣ Basic Pattern (YOU’LL USE THIS 90% OF THE TIME)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```tsx
+"use client";
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+export default function Page() {
+  const container = useRef<HTMLDivElement>(null);
 
-## Deploy on Vercel
+  useGSAP(
+    () => {
+      gsap.to(".box", {
+        x: 200,
+        duration: 1,
+      });
+    },
+    { scope: container } // IMPORTANT
+  );
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+  return (
+    <div ref={container}>
+      <div className="box">Hello</div>
+    </div>
+  );
+}
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🧠 **Rule**:
+
+* `useRef` → wrap your section
+* `scope` → avoids selector hell & memory leaks
+
+---
+
+## 2️⃣ Core GSAP Methods (MEMORIZE THESE 4)
+
+### ▶️ `gsap.to()`
+
+```ts
+gsap.to(".box", {
+  x: 100,
+  opacity: 1,
+  duration: 1,
+});
+```
+
+### ◀️ `gsap.from()`
+
+```ts
+gsap.from(".box", {
+  y: 50,
+  opacity: 0,
+  duration: 1,
+});
+```
+
+### 🔁 `gsap.fromTo()`
+
+```ts
+gsap.fromTo(
+  ".box",
+  { opacity: 0 },
+  { opacity: 1, duration: 1 }
+);
+```
+
+### 🧩 `gsap.set()`
+
+```ts
+gsap.set(".box", { opacity: 0 });
+```
+
+---
+
+## 3️⃣ Timeline (WHEN animations depend on each other)
+
+```ts
+const tl = gsap.timeline();
+
+tl.from(".title", { y: 50, opacity: 0 })
+  .from(".text", { opacity: 0 }, "-=0.3")
+  .to(".box", { x: 100 });
+```
+
+🧠 **Use timeline when:**
+
+* Sequence matters
+* Multiple animations feel “chained”
+* You want delays without chaos
+
+---
+
+## 4️⃣ Easing Cheat Sheet
+
+```ts
+ease: "power1.out"
+ease: "power2.inOut"
+ease: "expo.out"
+ease: "back.out(1.7)"
+```
+
+🔥 Most used:
+
+* `"power2.out"`
+* `"expo.out"`
+
+---
+
+## 5️⃣ Hover Animation
+
+```tsx
+<div
+  className="box"
+  onMouseEnter={() =>
+    gsap.to(".box", { scale: 1.1, duration: 0.3 })
+  }
+  onMouseLeave={() =>
+    gsap.to(".box", { scale: 1, duration: 0.3 })
+  }
+/>
+```
+
+🧠 Pro tip: **use refs for multiple elements**
+
+---
+
+## 6️⃣ Click Animation
+
+```ts
+onClick={() => {
+  gsap.to(".box", {
+    rotation: 360,
+    duration: 0.6,
+    ease: "power2.out",
+  });
+}}
+```
+
+---
+
+## 7️⃣ Animating Multiple Elements (stagger 🔥)
+
+```ts
+gsap.from(".item", {
+  y: 30,
+  opacity: 0,
+  stagger: 0.1,
+});
+```
+
+```ts
+stagger: {
+  each: 0.1,
+  from: "center",
+}
+```
+
+---
+
+## 8️⃣ ScrollTrigger (MOST COMMON USE CASE)
+
+```ts
+import ScrollTrigger from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
+```
+
+```ts
+gsap.from(".section", {
+  scrollTrigger: {
+    trigger: ".section",
+    start: "top 80%",
+    end: "bottom 20%",
+    scrub: true,
+  },
+  y: 100,
+  opacity: 0,
+});
+```
+
+🧠 Remember:
+
+* `trigger` → element to watch
+* `start` → when animation begins
+* `scrub` → ties animation to scroll
+
+---
+
+## 9️⃣ Word / Letter Animation (Text split)
+
+```ts
+gsap.from(".word", {
+  opacity: 0,
+  y: 20,
+  stagger: 0.05,
+});
+```
+
+🧠 You split text in JSX, GSAP just animates.
+
+---
+
+## 🔟 Cleanup / Auto Revert (IMPORTANT IN NEXT.JS)
+
+```ts
+useGSAP(() => {
+  gsap.to(".box", { x: 100 });
+});
+```
+
+✔ Automatically cleans on route change
+✔ No memory leaks
+✔ No double animations
+
+---
+
+## 1️⃣1️⃣ Updating GSAP When You Save (Dev Mode Fix)
+
+If GSAP doesn’t update on hot reload:
+
+```ts
+useGSAP(() => {
+  gsap.killTweensOf(".box");
+
+  gsap.to(".box", {
+    x: 200,
+  });
+});
+```
+
+---
+
+## 🧠 Mental Model (THIS IS GOLD)
+
+| If you want...    | Use                 |
+| ----------------- | ------------------- |
+| One animation     | `gsap.to()`         |
+| Entrance effect   | `gsap.from()`       |
+| Control start/end | `fromTo()`          |
+| Many steps        | `timeline()`        |
+| On scroll         | `ScrollTrigger`     |
+| On hover/click    | event + `gsap.to()` |
+
+---
+
+## 🔖 My Recommendation
+
+👉 Save this as `gsap-cheatsheet.md`
+👉 Bookmark it
+👉 Stop trying to memorize — **recognition > memory**
+
+If you want next:
+
+* 🔥 **GSAP + Tailwind patterns**
+* 🔥 **GSAP text animations (word/letter reveal)**
+* 🔥 **GSAP performance rules (no jank)**
+
+Just tell me 👀

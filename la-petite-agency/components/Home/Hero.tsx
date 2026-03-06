@@ -32,11 +32,11 @@ export default function Hero() {
   return (
     <div
       ref={containerRef}
-      className='flex flex-col mx-auto text-9xl font-bold overflow-hidden'
+      className='flex flex-col mx-auto text-7xl md:text-9xl mt-30 font-bold overflow-hidden'
     >
       <div className="hero-line text-white">That</div>
 
-      <div className='hero-line relative w-[490px]  h-32 '>
+      <div className='hero-line relative md:w-[490px] w-[280px] md:h-32 h-24 '>
         <Image
           src='/images/CreativeOriginalBold.png'
           alt='Logo'

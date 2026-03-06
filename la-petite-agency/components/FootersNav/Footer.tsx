@@ -5,15 +5,15 @@ import { FaInstagram, FaLinkedin } from "react-icons/fa6";
 
 export default function Footer() {
   return (
-    <footer className="border-t-2 rounded-2xl border-white text-white relative py-14">
+    <footer className="border-t-2 md:p-10 rounded-2xl border-white text-white relative py-14">
       <div className="container px-4 md:px-0 mx-auto flex flex-col md:justify-between gap-8">
         {/* Navigation Links */}
         <nav className="flex flex-col md:flex-row gap-6">
           {[
-            { name: "OUR WORKS", href: "/our-work" },
+            { name: "WEB SITES", href: "/websites" },
+            { name: "DESIGNS", href: "/designs" },
+            { name: "BRANDING", href: "/branding" },
             { name: "ABOUT US", href: "/about-us" },
-            { name: "JOIN US", href: "/join-us" },
-            { name: "BLOG", href: "/blog" },
           ].map((link) => (
             <li key={link.name} className="flex items-center gap-2 text-3xl">
               <Link href={link.href} >
