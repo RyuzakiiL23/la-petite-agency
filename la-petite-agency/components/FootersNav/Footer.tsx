@@ -13,7 +13,7 @@ export default function Footer() {
             { name: "WEB SITES", href: "/websites" },
             { name: "DESIGNS", href: "/designs" },
             { name: "BRANDING", href: "/branding" },
-            { name: "ABOUT US", href: "/about-us" },
+            { name: "ABOUT US", href: "/about" },
           ].map((link) => (
             <li key={link.name} className="flex items-center gap-2 text-3xl">
               <Link href={link.href} >
@@ -52,7 +52,7 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="container px-4 md:px-0 mx-auto mt-6 flex flex-col md:flex-row  justify-between gap-4 pt-4 text-sm">
-        <p>© Copyright La petite Agency 2025, part of the Wammy&apos;s House Project.</p>
+        <p>© Copyright La petite Agency 2026, part of <span className="font-bold">Matjarify</span> Project.</p>
         <div className="flex items-center gap-4">
           <Link href="/terms-of-use" className="hover:underline">
             Terms of Use

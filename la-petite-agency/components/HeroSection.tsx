@@ -37,7 +37,9 @@ const HeroStickySection: React.FC = () => {
 
             {/* Smiley face gif */}
             <div>
-              <img
+              <Image
+               width={100}
+                height={100}
                 src="https://cms.thatlot.co.uk/wp-content/uploads/2024/08/smiley_face-2.gif"
                 alt="smiley face"
                 className="h-20 w-auto"

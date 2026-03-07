@@ -41,7 +41,7 @@ export default function Nav() {
             </SheetHeader>
             <div className="h-full w-full flex flex-col justify-center text-4xl text-[#332E4D] space-y-5 pl-14">
               <SheetClose asChild>
-                <Link href="/our-work">
+                <Link href="/websites">
                   <NavButtons tx="WEB SITES" iconSize="text-2xl" />
                 </Link>
               </SheetClose>
@@ -59,7 +59,7 @@ export default function Nav() {
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
-                <Link href="/about-us">
+                <Link href="/about">
                   <NavButtons tx="ABOUT US" iconSize="text-2xl" />
                 </Link>
               </SheetClose>

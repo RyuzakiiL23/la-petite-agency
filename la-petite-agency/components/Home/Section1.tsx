@@ -5,7 +5,6 @@ import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/all';
 import { useEffect, useRef } from 'react';
 import Section2 from './Section2';
-import Section3 from './Section3';
 import Image from 'next/image';
 import Websites from './Websites';
 import Designs from './Designs';
@@ -203,7 +202,6 @@ export default function Section1() {
           </div>
         </div>
         <Section2 />
-        {/* <Section3 /> */}
         <Websites/>
         <Designs/>
         <Branding/>
