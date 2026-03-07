@@ -3,19 +3,24 @@ import { Works } from "@/types/works";
 export const works: Works = {
   designs: [
     {
-      title: "Trading Journal",
-      page: "verdant-home1",
+      title: "LUXE FURNISH – Modern Home Furniture Store",
+      page: "luxe-furnish",
       "The challenge":
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae sapien sit amet lorem varius malesuada.",
+        "Design a modern and premium e-commerce experience for a home furniture brand that sells stylish furniture for living spaces. The challenge was to create a layout that highlights large furniture pieces such as sofas, dining tables, and beds while maintaining a clean and elegant browsing experience. The interface also needed to help users easily explore different furniture categories and compare materials, styles, and sizes before making a purchase.",
       "The work":
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae sapien sit amet lorem varius malesuada.",
+        "I designed a complete UI system for LUXE FURNISH including a landing page, product catalog, category pages, product detail pages, and a streamlined checkout flow. The design focuses on a luxurious and modern aesthetic using neutral tones, spacious layouts, and high-quality product imagery. I created structured product grids with filtering options for furniture type, material, color, and price, along with detailed product pages that showcase product dimensions, materials, and multiple viewing angles.",
       "The result":
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae sapien sit amet lorem varius malesuada.",
+        "The final design delivers a premium shopping experience for customers looking to furnish their homes with modern furniture. The layout emphasizes product visuals and clear navigation, making it easy for users to explore collections and find the right pieces for their space. The modular design system also makes the store scalable for future features such as curated room collections, interior inspiration galleries, and seasonal furniture collections.",
       image: {
-        hero: "/images/verdant/hero.png",
-        challenge: ["/images/blog1.jpg"],
-        work: ["/images/blog1.jpg"],
-        result: ["/images/blog1.jpg"],
+        hero: "/images/furnish/hero.png",
+        challenge: ["/images/furnish/chal.png"],
+        work: ["/images/furnish/work-1.png", "/images/furnish/work-2.png"],
+        result: [
+          "/images/furnish/result-1.png",
+          "/images/furnish/result-2.png",
+          "/images/furnish/result-3.png",
+          "/images/furnish/result-4.png",
+        ],
       },
     },
     {
@@ -31,7 +36,6 @@ export const works: Works = {
         hero: "/images/verdant/hero.png",
         challenge: ["/images/verdant/verdant-home-hero.png"],
         work: ["/images/verdant/work-1.png", "/images/verdant/work-2.png"],
-        // result: ["/images/verdant/verdant-home-hero.png", "/images/verdant/cards.png", "/images/verdant/filter.png", "/images/verdant/checkout.png", "/images/verdant/Section-Benefits.png", "/images/verdant/product-page.png"],
         result: [
           "/images/verdant/result-1.png",
           "/images/verdant/result-2.png",
@@ -42,19 +46,24 @@ export const works: Works = {
       },
     },
     {
-      title: "Urban Shadows",
-      page: "verdant-home",
+      title: "FitTrack – Fitness Tracking Dashboard",
+      page: "FitTrack",
       "The challenge":
-        "Suspendisse potenti. Aenean tincidunt nunc non odio luctus, sed bibendum neque imperdiet.",
+        "Create an intuitive dashboard for a fitness tracking platform that helps users monitor workouts, track progress, and manage health goals. The challenge was designing a clear interface that presents complex data like activity stats, workout history, and progress charts without overwhelming the user.",
       "The work":
-        "Suspendisse potenti. Aenean tincidunt nunc non odio luctus, sed bibendum neque imperdiet.",
+        "I designed a responsive dashboard with key sections such as activity overview, workout tracking, progress analytics, and goal management. The interface includes data visualizations for steps, calories burned, and workout duration. I focused on creating clear navigation and modular dashboard widgets so users can easily view their performance and stay motivated.",
       "The result":
-        "Suspendisse potenti. Aenean tincidunt nunc non odio luctus, sed bibendum neque imperdiet.",
+        "The final design provides users with a clear and motivating way to track their fitness journey. The dashboard organizes important metrics into easy-to-read visual components, making it simple to monitor progress and maintain fitness goals. The scalable layout allows future integration with wearable devices and additional health tracking features.",
       image: {
-        hero: "/images/verdant/hero.png",
-        challenge: ["/images/blog3.png"],
-        work: ["/images/blog3.png"],
-        result: ["/images/blog3.png"],
+        hero: "/images/fitness/hero.png",
+        challenge: ["/images/fitness/chal.png"],
+        work: ["/images/fitness/work-1.png", "/images/fitness/work-2.png"],
+        result: [
+          "/images/fitness/result-1.png",
+          "/images/fitness/result-2.png",
+          "/images/fitness/result-3.png",
+          "/images/fitness/result-4.png",
+        ],
       },
     },
     {
@@ -89,6 +98,27 @@ export const works: Works = {
   ],
   websites: [
     {
+      title: "LUXE FURNISH – Modern Home Furniture Store",
+      page: "luxe-furnish",
+      "The challenge":
+        "Design a modern and premium e-commerce experience for a home furniture brand that sells stylish furniture for living spaces. The challenge was to create a layout that highlights large furniture pieces such as sofas, dining tables, and beds while maintaining a clean and elegant browsing experience. The interface also needed to help users easily explore different furniture categories and compare materials, styles, and sizes before making a purchase.",
+      "The work":
+        "I designed a complete UI system for LUXE FURNISH including a landing page, product catalog, category pages, product detail pages, and a streamlined checkout flow. The design focuses on a luxurious and modern aesthetic using neutral tones, spacious layouts, and high-quality product imagery. I created structured product grids with filtering options for furniture type, material, color, and price, along with detailed product pages that showcase product dimensions, materials, and multiple viewing angles.",
+      "The result":
+        "The final design delivers a premium shopping experience for customers looking to furnish their homes with modern furniture. The layout emphasizes product visuals and clear navigation, making it easy for users to explore collections and find the right pieces for their space. The modular design system also makes the store scalable for future features such as curated room collections, interior inspiration galleries, and seasonal furniture collections.",
+      image: {
+        hero: "/images/furnish/hero.png",
+        challenge: ["/images/furnish/chal.png"],
+        work: ["/images/furnish/work-1.png", "/images/furnish/work-2.png"],
+        result: [
+          "/images/furnish/result-1.png",
+          "/images/furnish/result-2.png",
+          "/images/furnish/result-3.png",
+          "/images/furnish/result-4.png",
+        ],
+      },
+    },
+    {
       title: "Verdant Home – Indoor Plant Store",
       page: "verdant-home",
       "The challenge":
@@ -101,7 +131,6 @@ export const works: Works = {
         hero: "/images/verdant/hero.png",
         challenge: ["/images/verdant/verdant-home-hero.png"],
         work: ["/images/verdant/work-1.png", "/images/verdant/work-2.png"],
-        // result: ["/images/verdant/verdant-home-hero.png", "/images/verdant/cards.png", "/images/verdant/filter.png", "/images/verdant/checkout.png", "/images/verdant/Section-Benefits.png", "/images/verdant/product-page.png"],
         result: [
           "/images/verdant/result-1.png",
           "/images/verdant/result-2.png",
@@ -112,19 +141,24 @@ export const works: Works = {
       },
     },
     {
-      title: "Golden Horizon",
-      page: "verdant-home",
+      title: "FitTrack – Fitness Tracking Dashboard",
+      page: "FitTrack",
       "The challenge":
-        "Curabitur ullamcorper nisl vel mauris bibendum, nec egestas metus bibendum.",
+        "Create an intuitive dashboard for a fitness tracking platform that helps users monitor workouts, track progress, and manage health goals. The challenge was designing a clear interface that presents complex data like activity stats, workout history, and progress charts without overwhelming the user.",
       "The work":
-        "Curabitur ullamcorper nisl vel mauris bibendum, nec egestas metus bibendum.",
+        "I designed a responsive dashboard with key sections such as activity overview, workout tracking, progress analytics, and goal management. The interface includes data visualizations for steps, calories burned, and workout duration. I focused on creating clear navigation and modular dashboard widgets so users can easily view their performance and stay motivated.",
       "The result":
-        "Curabitur ullamcorper nisl vel mauris bibendum, nec egestas metus bibendum.",
+        "The final design provides users with a clear and motivating way to track their fitness journey. The dashboard organizes important metrics into easy-to-read visual components, making it simple to monitor progress and maintain fitness goals. The scalable layout allows future integration with wearable devices and additional health tracking features.",
       image: {
-        hero: "/images/verdant/hero.png",
-        challenge: ["/images/blog2.jpg"],
-        work: ["/images/blog2.jpg"],
-        result: ["/images/blog2.jpg"],
+        hero: "/images/fitness/hero.png",
+        challenge: ["/images/fitness/chal.png"],
+        work: ["/images/fitness/work-1.png", "/images/fitness/work-2.png"],
+        result: [
+          "/images/fitness/result-1.png",
+          "/images/fitness/result-2.png",
+          "/images/fitness/result-3.png",
+          "/images/fitness/result-4.png",
+        ],
       },
     },
     {
@@ -175,6 +209,27 @@ export const works: Works = {
   ],
   branding: [
     {
+      title: "LUXE FURNISH – Modern Home Furniture Store",
+      page: "luxe-furnish",
+      "The challenge":
+        "Design a modern and premium e-commerce experience for a home furniture brand that sells stylish furniture for living spaces. The challenge was to create a layout that highlights large furniture pieces such as sofas, dining tables, and beds while maintaining a clean and elegant browsing experience. The interface also needed to help users easily explore different furniture categories and compare materials, styles, and sizes before making a purchase.",
+      "The work":
+        "I designed a complete UI system for LUXE FURNISH including a landing page, product catalog, category pages, product detail pages, and a streamlined checkout flow. The design focuses on a luxurious and modern aesthetic using neutral tones, spacious layouts, and high-quality product imagery. I created structured product grids with filtering options for furniture type, material, color, and price, along with detailed product pages that showcase product dimensions, materials, and multiple viewing angles.",
+      "The result":
+        "The final design delivers a premium shopping experience for customers looking to furnish their homes with modern furniture. The layout emphasizes product visuals and clear navigation, making it easy for users to explore collections and find the right pieces for their space. The modular design system also makes the store scalable for future features such as curated room collections, interior inspiration galleries, and seasonal furniture collections.",
+      image: {
+        hero: "/images/furnish/hero.png",
+        challenge: ["/images/furnish/chal.png"],
+        work: ["/images/furnish/work-1.png", "/images/furnish/work-2.png"],
+        result: [
+          "/images/furnish/result-1.png",
+          "/images/furnish/result-2.png",
+          "/images/furnish/result-3.png",
+          "/images/furnish/result-4.png",
+        ],
+      },
+    },
+    {
       title: "Verdant Home – Indoor Plant Store",
       page: "verdant-home",
       "The challenge":
@@ -187,7 +242,6 @@ export const works: Works = {
         hero: "/images/verdant/hero.png",
         challenge: ["/images/verdant/verdant-home-hero.png"],
         work: ["/images/verdant/work-1.png", "/images/verdant/work-2.png"],
-        // result: ["/images/verdant/verdant-home-hero.png", "/images/verdant/cards.png", "/images/verdant/filter.png", "/images/verdant/checkout.png", "/images/verdant/Section-Benefits.png", "/images/verdant/product-page.png"],
         result: [
           "/images/verdant/result-1.png",
           "/images/verdant/result-2.png",
@@ -198,19 +252,24 @@ export const works: Works = {
       },
     },
     {
-      title: "Golden Horizon",
-      page: "verdant-home",
+      title: "FitTrack – Fitness Tracking Dashboard",
+      page: "FitTrack",
       "The challenge":
-        "Curabitur ullamcorper nisl vel mauris bibendum, nec egestas metus bibendum.",
+        "Create an intuitive dashboard for a fitness tracking platform that helps users monitor workouts, track progress, and manage health goals. The challenge was designing a clear interface that presents complex data like activity stats, workout history, and progress charts without overwhelming the user.",
       "The work":
-        "Curabitur ullamcorper nisl vel mauris bibendum, nec egestas metus bibendum.",
+        "I designed a responsive dashboard with key sections such as activity overview, workout tracking, progress analytics, and goal management. The interface includes data visualizations for steps, calories burned, and workout duration. I focused on creating clear navigation and modular dashboard widgets so users can easily view their performance and stay motivated.",
       "The result":
-        "Curabitur ullamcorper nisl vel mauris bibendum, nec egestas metus bibendum.",
+        "The final design provides users with a clear and motivating way to track their fitness journey. The dashboard organizes important metrics into easy-to-read visual components, making it simple to monitor progress and maintain fitness goals. The scalable layout allows future integration with wearable devices and additional health tracking features.",
       image: {
-        hero: "/images/verdant/hero.png",
-        challenge: ["/images/blog2.jpg"],
-        work: ["/images/blog2.jpg"],
-        result: ["/images/blog2.jpg"],
+        hero: "/images/fitness/hero.png",
+        challenge: ["/images/fitness/chal.png"],
+        work: ["/images/fitness/work-1.png", "/images/fitness/work-2.png"],
+        result: [
+          "/images/fitness/result-1.png",
+          "/images/fitness/result-2.png",
+          "/images/fitness/result-3.png",
+          "/images/fitness/result-4.png",
+        ],
       },
     },
     {
