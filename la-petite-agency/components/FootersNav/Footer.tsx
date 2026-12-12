@@ -13,7 +13,9 @@ export default function Footer() {
             { name: "WEB SITES", href: "/websites" },
             { name: "DESIGNS", href: "/designs" },
             { name: "BRANDING", href: "/branding" },
+            { name: "SERVICES", href: "/services" },
             { name: "ABOUT US", href: "/about" },
+            { name: "CONTACT", href: "/contact" },
           ].map((link) => (
             <li key={link.name} className="flex items-center gap-2 text-3xl">
               <Link href={link.href} >
@@ -41,7 +43,7 @@ export default function Footer() {
         <Link href="/">
           <Image
             src="/images/LogoDark.png"
-            alt="That Lot Logo"
+            alt="La Petite Agency logo"
             width={135}
             height={40}
           />
@@ -57,7 +59,7 @@ export default function Footer() {
           <Link href="/terms-of-use" className="hover:underline">
             Terms of Use
           </Link>
-          <Link href="/modern-slavery-act-statement" className="hover:underline">
+          <Link href="/cookies-policy" className="hover:underline">
             Cookies policy
           </Link>
           <Link href="/privacy-policy" className="hover:underline">
