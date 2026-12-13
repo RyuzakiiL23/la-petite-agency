@@ -91,16 +91,16 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
             {image.result.map((img, index) => (
               <div
                 key={index}
-                // Use aspect-ratio classes to give the container a height if it doesn't have one
-                className="relative aspect-video w-full rounded-lg overflow-hidden"
+                className="relative w-full rounded-lg overflow-hidden"
               >
                 <Image
                   src={img}
                   alt={`Result showcase ${index + 1}`}
                   width={1920}
                   height={1080}
-                  className="w-full h-auto"
-                  quality={90} // Increase from default 75 to 90 or 100
+                  sizes="100vw"
+                  className="w-full h-auto block"
+                  quality={90}
                 />
               </div>
             ))}

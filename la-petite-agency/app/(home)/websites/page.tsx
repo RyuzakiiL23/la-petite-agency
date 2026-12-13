@@ -1,4 +1,4 @@
-import Websites from "@/components/Home/Websites";
+import WorkGrid from "@/components/Works/WorkGrid";
 import Image from "next/image";
 import React from "react";
 
@@ -25,7 +25,7 @@ export default function page() {
       {/* Body */}
 
       <div className="h-full w-full bg-[#0b0913] relative">
-        <Websites/>
+        <WorkGrid category="websites" />
       </div>
     </div>
   );

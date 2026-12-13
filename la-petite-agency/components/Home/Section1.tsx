@@ -6,9 +6,7 @@ import { ScrollTrigger } from 'gsap/all';
 import { useEffect, useRef } from 'react';
 import Section2 from './Section2';
 import Image from 'next/image';
-import Websites from './Websites';
-import Designs from './Designs';
-import Branding from './Branding';
+import WorkGrid from '@/components/Works/WorkGrid';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -202,9 +200,9 @@ export default function Section1() {
           </div>
         </div>
         <Section2 />
-        <Websites/>
-        <Designs/>
-        <Branding/>
+        <WorkGrid category="websites" preview />
+        <WorkGrid category="designs" preview />
+        <WorkGrid category="branding" preview />
       </div>
     </>
   );

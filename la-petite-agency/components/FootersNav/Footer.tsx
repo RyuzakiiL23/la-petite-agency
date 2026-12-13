@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import NavButtons from "../utils/NavButtons";
-import { FaInstagram, FaLinkedin } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa6";
 
 export default function Footer() {
   return (
@@ -32,12 +32,22 @@ export default function Footer() {
       <div className="container px-4 md:px-0 mx-auto flex justify-between items-center gap-8">
         {/* Social Links */}
         <ul className="flex items-center gap-4 text-xl ">
-          <li className="cursor-pointer">
-            <FaInstagram/>
-          </li>
-          <li className="cursor-pointer">
-            <FaLinkedin/>
-          </li>
+          {[
+            { label: "Omar on GitHub", href: "https://github.com/RyuzakiiL23" },
+            { label: "Hamza on GitHub", href: "https://github.com/hamza-25" },
+          ].map((s) => (
+            <li key={s.href}>
+              <Link
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={s.label}
+                className="hover:text-primary transition-colors"
+              >
+                <FaGithub />
+              </Link>
+            </li>
+          ))}
         </ul>
         {/* Logo */}
         <Link href="/">
