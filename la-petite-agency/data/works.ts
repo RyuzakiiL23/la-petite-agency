@@ -3,6 +3,51 @@ import { Works } from "@/types/works";
 export const works: Works = {
   designs: [
     {
+      title: "Equibest – Electric Scooters & Bikes Store",
+      page: "equibest",
+      "The challenge":
+        "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
+      "The work":
+        "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
+      "The result":
+        "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride.",
+      image: {
+        hero: "/images/equibest/hero.png",
+        challenge: ["/images/equibest/chal.png"],
+        work: ["/images/equibest/work-1.png", "/images/equibest/work-2.png"],
+        result: [
+          "/images/equibest/result-1.png",
+          "/images/equibest/result-2.png",
+          "/images/equibest/result-3.png",
+          "/images/equibest/result-4.png",
+          "/images/equibest/result-5.png",
+          "/images/equibest/result-6.png",
+        ],
+      },
+    },
+    {
+      title: "Kaminfo – Computers, TVs & Gaming Store",
+      page: "kaminfo",
+      "The challenge":
+        "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
+      "The work":
+        "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
+      "The result":
+        "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions.",
+      image: {
+        hero: "/images/kaminfo/hero.png",
+        challenge: ["/images/kaminfo/chal.png"],
+        work: ["/images/kaminfo/work-1.png", "/images/kaminfo/work-2.png"],
+        result: [
+          "/images/kaminfo/result-1.png",
+          "/images/kaminfo/result-2.png",
+          "/images/kaminfo/result-3.png",
+          "/images/kaminfo/result-4.png",
+          "/images/kaminfo/result-5.png",
+        ],
+      },
+    },
+    {
       title: "LUXE FURNISH – Modern Home Furniture Store",
       page: "luxe-furnish",
       "The challenge":
@@ -63,57 +108,57 @@ export const works: Works = {
           "/images/fitness/result-2.png",
           "/images/fitness/result-3.png",
           "/images/fitness/result-4.png",
-        ],
-      },
-    },
-    {
-      title: "Equibest – Electric Scooters & Bikes Store",
-      page: "equibest",
-      "The challenge":
-        "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
-      "The work":
-        "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
-      "The result":
-        "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride.",
-      image: {
-        hero: "/images/equibest/hero.png",
-        challenge: ["/images/equibest/chal.png"],
-        work: ["/images/equibest/work-1.png", "/images/equibest/work-2.png"],
-        result: [
-          "/images/equibest/result-1.png",
-          "/images/equibest/result-2.png",
-          "/images/equibest/result-3.png",
-          "/images/equibest/result-4.png",
-          "/images/equibest/result-5.png",
-          "/images/equibest/result-6.png",
-        ],
-      },
-    },
-    {
-      title: "Kaminfo – Computers, TVs & Gaming Store",
-      page: "kaminfo",
-      "The challenge":
-        "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
-      "The work":
-        "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
-      "The result":
-        "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions.",
-      image: {
-        hero: "/images/fitness/hero.png",
-        challenge: ["/images/fitness/chal.png"],
-        work: ["/images/fitness/work-1.png", "/images/fitness/work-2.png"],
-        result: [
-          "/images/kaminfo/result-1.png",
-          "/images/kaminfo/result-2.png",
-          "/images/kaminfo/result-3.png",
-          "/images/kaminfo/result-4.png",
-          "/images/kaminfo/result-5.png",
         ],
       },
     },
   ],
   websites: [
     {
+      title: "Equibest – Electric Scooters & Bikes Store",
+      page: "equibest",
+      "The challenge":
+        "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
+      "The work":
+        "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
+      "The result":
+        "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride.",
+      image: {
+        hero: "/images/equibest/hero.png",
+        challenge: ["/images/equibest/chal.png"],
+        work: ["/images/equibest/work-1.png", "/images/equibest/work-2.png"],
+        result: [
+          "/images/equibest/result-1.png",
+          "/images/equibest/result-2.png",
+          "/images/equibest/result-3.png",
+          "/images/equibest/result-4.png",
+          "/images/equibest/result-5.png",
+          "/images/equibest/result-6.png",
+        ],
+      },
+    },
+    {
+      title: "Kaminfo – Computers, TVs & Gaming Store",
+      page: "kaminfo",
+      "The challenge":
+        "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
+      "The work":
+        "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
+      "The result":
+        "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions.",
+      image: {
+        hero: "/images/kaminfo/hero.png",
+        challenge: ["/images/kaminfo/chal.png"],
+        work: ["/images/kaminfo/work-1.png", "/images/kaminfo/work-2.png"],
+        result: [
+          "/images/kaminfo/result-1.png",
+          "/images/kaminfo/result-2.png",
+          "/images/kaminfo/result-3.png",
+          "/images/kaminfo/result-4.png",
+          "/images/kaminfo/result-5.png",
+        ],
+      },
+    },
+    {
       title: "LUXE FURNISH – Modern Home Furniture Store",
       page: "luxe-furnish",
       "The challenge":
@@ -174,57 +219,57 @@ export const works: Works = {
           "/images/fitness/result-2.png",
           "/images/fitness/result-3.png",
           "/images/fitness/result-4.png",
-        ],
-      },
-    },
-    {
-      title: "Equibest – Electric Scooters & Bikes Store",
-      page: "equibest",
-      "The challenge":
-        "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
-      "The work":
-        "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
-      "The result":
-        "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride.",
-      image: {
-        hero: "/images/equibest/hero.png",
-        challenge: ["/images/equibest/chal.png"],
-        work: ["/images/equibest/work-1.png", "/images/equibest/work-2.png"],
-        result: [
-          "/images/equibest/result-1.png",
-          "/images/equibest/result-2.png",
-          "/images/equibest/result-3.png",
-          "/images/equibest/result-4.png",
-          "/images/equibest/result-5.png",
-          "/images/equibest/result-6.png",
-        ],
-      },
-    },
-    {
-      title: "Kaminfo – Computers, TVs & Gaming Store",
-      page: "kaminfo",
-      "The challenge":
-        "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
-      "The work":
-        "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
-      "The result":
-        "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions.",
-      image: {
-        hero: "/images/fitness/hero.png",
-        challenge: ["/images/fitness/chal.png"],
-        work: ["/images/fitness/work-1.png", "/images/fitness/work-2.png"],
-        result: [
-          "/images/kaminfo/result-1.png",
-          "/images/kaminfo/result-2.png",
-          "/images/kaminfo/result-3.png",
-          "/images/kaminfo/result-4.png",
-          "/images/kaminfo/result-5.png",
         ],
       },
     },
   ],
   branding: [
     {
+      title: "Equibest – Electric Scooters & Bikes Store",
+      page: "equibest",
+      "The challenge":
+        "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
+      "The work":
+        "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
+      "The result":
+        "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride.",
+      image: {
+        hero: "/images/equibest/hero.png",
+        challenge: ["/images/equibest/chal.png"],
+        work: ["/images/equibest/work-1.png", "/images/equibest/work-2.png"],
+        result: [
+          "/images/equibest/result-1.png",
+          "/images/equibest/result-2.png",
+          "/images/equibest/result-3.png",
+          "/images/equibest/result-4.png",
+          "/images/equibest/result-5.png",
+          "/images/equibest/result-6.png",
+        ],
+      },
+    },
+    {
+      title: "Kaminfo – Computers, TVs & Gaming Store",
+      page: "kaminfo",
+      "The challenge":
+        "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
+      "The work":
+        "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
+      "The result":
+        "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions.",
+      image: {
+        hero: "/images/kaminfo/hero.png",
+        challenge: ["/images/kaminfo/chal.png"],
+        work: ["/images/kaminfo/work-1.png", "/images/kaminfo/work-2.png"],
+        result: [
+          "/images/kaminfo/result-1.png",
+          "/images/kaminfo/result-2.png",
+          "/images/kaminfo/result-3.png",
+          "/images/kaminfo/result-4.png",
+          "/images/kaminfo/result-5.png",
+        ],
+      },
+    },
+    {
       title: "LUXE FURNISH – Modern Home Furniture Store",
       page: "luxe-furnish",
       "The challenge":
@@ -285,51 +330,6 @@ export const works: Works = {
           "/images/fitness/result-2.png",
           "/images/fitness/result-3.png",
           "/images/fitness/result-4.png",
-        ],
-      },
-    },
-    {
-      title: "Equibest – Electric Scooters & Bikes Store",
-      page: "equibest",
-      "The challenge":
-        "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
-      "The work":
-        "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
-      "The result":
-        "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride.",
-      image: {
-        hero: "/images/equibest/hero.png",
-        challenge: ["/images/equibest/chal.png"],
-        work: ["/images/equibest/work-1.png", "/images/equibest/work-2.png"],
-        result: [
-          "/images/equibest/result-1.png",
-          "/images/equibest/result-2.png",
-          "/images/equibest/result-3.png",
-          "/images/equibest/result-4.png",
-          "/images/equibest/result-5.png",
-          "/images/equibest/result-6.png",
-        ],
-      },
-    },
-    {
-      title: "Kaminfo – Computers, TVs & Gaming Store",
-      page: "kaminfo",
-      "The challenge":
-        "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
-      "The work":
-        "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
-      "The result":
-        "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions.",
-      image: {
-        hero: "/images/fitness/hero.png",
-        challenge: ["/images/fitness/chal.png"],
-        work: ["/images/fitness/work-1.png", "/images/fitness/work-2.png"],
-        result: [
-          "/images/kaminfo/result-1.png",
-          "/images/kaminfo/result-2.png",
-          "/images/kaminfo/result-3.png",
-          "/images/kaminfo/result-4.png",
-          "/images/kaminfo/result-5.png",
         ],
       },
     },
