@@ -1,9 +1,125 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { site } from "@/data/site";
 
 const projectTypes = ["Website", "Design", "Branding", "Not sure yet"];
+
+function Dropdown({
+  name,
+  options,
+  className,
+}: {
+  name: string;
+  options: string[];
+  className: string;
+}) {
+  const [open, setOpen] = useState(false);
+  const [selected, setSelected] = useState<string[]>([options[0]]);
+  const value = options.filter((o) => selected.includes(o)).join(", ");
+  const [active, setActive] = useState(0);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    function onDoc(e: MouseEvent) {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    }
+    document.addEventListener("mousedown", onDoc);
+    return () => document.removeEventListener("mousedown", onDoc);
+  }, []);
+
+  // "Not sure yet" (last option) is exclusive; at least one must stay selected.
+  function toggle(i: number) {
+    const o = options[i];
+    const exclusive = i === options.length - 1;
+    setActive(i);
+    setSelected((cur) => {
+      if (cur.includes(o)) return cur.length > 1 ? cur.filter((x) => x !== o) : cur;
+      if (exclusive) return [o];
+      return [...cur.filter((x) => x !== options[options.length - 1]), o];
+    });
+  }
+
+  function onKeyDown(e: React.KeyboardEvent) {
+    if (e.key === "Escape") return setOpen(false);
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!open) return setOpen(true);
+      setActive((a) =>
+        e.key === "ArrowDown"
+          ? Math.min(a + 1, options.length - 1)
+          : Math.max(a - 1, 0),
+      );
+    } else if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      if (open) toggle(active);
+      else setOpen(true);
+    }
+  }
+
+  return (
+    <div ref={ref} className="relative">
+      <input type="hidden" name={name} value={value} />
+      <button
+        type="button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+        onKeyDown={onKeyDown}
+        className={`${className} flex items-center justify-between text-left cursor-pointer ${
+          open ? "border-primary" : ""
+        }`}
+      >
+        <span className="truncate pr-2">{value}</span>
+        <svg
+          className={`h-4 w-4 text-gray-400 transition-transform ${open ? "rotate-180" : ""}`}
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+        >
+          <path d="M5 8l5 5 5-5" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+      {open && (
+        <ul
+          role="listbox"
+          aria-multiselectable="true"
+          className="absolute z-20 mt-2 w-full overflow-hidden rounded-lg border border-white/30 bg-[#0b0913] py-1 shadow-xl"
+        >
+          {options.map((o, i) => (
+            <li
+              key={o}
+              role="option"
+              aria-selected={selected.includes(o)}
+              onMouseEnter={() => setActive(i)}
+              onClick={() => toggle(i)}
+              className={`flex cursor-pointer items-center justify-between px-4 py-2.5 text-sm transition-colors ${
+                i === active ? "bg-primary text-black" : "text-white"
+              }`}
+            >
+              {o}
+              <span
+                aria-hidden
+                className={`flex h-4 w-4 items-center justify-center rounded border text-[10px] leading-none ${
+                  selected.includes(o)
+                    ? i === active
+                      ? "border-black bg-black text-primary"
+                      : "border-primary bg-primary text-black"
+                    : i === active
+                      ? "border-black"
+                      : "border-white/40"
+                }`}
+              >
+                {selected.includes(o) && "✓"}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
 
 export default function ContactForm() {
   const hasWhatsapp = site.whatsapp.length > 0;
@@ -124,14 +240,10 @@ export default function ContactForm() {
         </label>
       </div>
       <div className="grid gap-5 md:grid-cols-2">
-        <label className="block">
-          <span className="text-sm text-gray-400">Project type</span>
-          <select name="type" className={`${field} bg-[#0b0913]`}>
-            {projectTypes.map((t) => (
-              <option key={t}>{t}</option>
-            ))}
-          </select>
-        </label>
+        <div className="block">
+          <span className="text-sm text-gray-400">Project type <span className="text-gray-500">(select all that apply)</span></span>
+          <Dropdown name="type" options={projectTypes} className={field} />
+        </div>
         <label className="block">
           <span className="text-sm text-gray-400">Budget (optional)</span>
           <input name="budget" className={field} placeholder="e.g. 3,000 – 5,000" />
