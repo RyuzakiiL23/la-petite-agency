@@ -3,7 +3,7 @@ import React from "react";
 
 export default function Section2() {
   return (
-    <div className="h-full w-full mb-20  flex justify-center mt-[1300px] z-50 relative ">
+    <div dir="ltr" className="h-full w-full mb-20  flex justify-center mt-[1300px] z-50 relative ">
       <div className="flex flex-col items-center mx-auto text-7xl md:text-9xl font-bold">
         <div className=" text-white">WORK</div>
         <div className=" text-white">THAT</div>

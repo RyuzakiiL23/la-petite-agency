@@ -1,8 +1,12 @@
 import type { WorkItem } from "@/types/works";
 import Image from "next/image";
 import React from "react";
+import { getT } from "@/lib/i18n/server";
+import { localizeWork } from "@/lib/i18n/works";
 
-export default function WorkDetail({ work }: { work: WorkItem }) {
+export default async function WorkDetail({ work: rawWork }: { work: WorkItem }) {
+  const { t } = await getT();
+  const work = localizeWork(t, rawWork);
 
   const {
     "The challenge": challenge,
@@ -18,7 +22,7 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
         <div className="h-40 flex justify-center md:h-90 w-full relative">
           <Image
             src={image.hero}
-            alt={`${work.title} hero`}
+            alt={t("works.detail.heroAlt", { title: work.title })}
             fill
             style={{ objectFit: "contain" }}
             className="pt-30 md:p-30"
@@ -32,14 +36,14 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
         <section className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h2 className="text-4xl md:text-5xl font-bold text-white">
-              The Challenge
+              {t("works.detail.challenge")}
             </h2>
             <p className="text-gray-300 text-lg leading-relaxed">{challenge}</p>
           </div>
           <div className="relative h-[400px] rounded-2xl overflow-hidden">
             <Image
               src={image.challenge[0]}
-              alt="Challenge visualization"
+              alt={t("works.detail.challengeAlt")}
               fill
               className="object-cover hover:scale-105 transition-transform duration-700"
             />
@@ -50,7 +54,7 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
         <section className="space-y-12">
           <div className="max-w-3xl">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              The Work
+              {t("works.detail.work")}
             </h2>
             <p className="text-gray-300 text-lg leading-relaxed">
               {description}
@@ -66,7 +70,7 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
               >
                 <Image
                   src={img}
-                  alt={`Work showcase ${index + 1}`}
+                  alt={t("works.detail.workAlt", { n: index + 1 })}
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-700"
                 />
@@ -79,7 +83,7 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
         <section className="space-y-12">
           <div className="max-w-3xl">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              The Result
+              {t("works.detail.result")}
             </h2>
             <p className="text-gray-300 text-lg leading-relaxed">{result}</p>
           </div>
@@ -95,7 +99,7 @@ export default function WorkDetail({ work }: { work: WorkItem }) {
               >
                 <Image
                   src={img}
-                  alt={`Result showcase ${index + 1}`}
+                  alt={t("works.detail.resultAlt", { n: index + 1 })}
                   width={1920}
                   height={1080}
                   sizes="100vw"

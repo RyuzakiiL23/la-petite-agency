@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/LegalPage";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Cookies Policy" };
+export async function generateMetadata(): Promise<Metadata> {
+  const { t } = await getT();
+  return { title: t("legal.cookies.title") };
+}
 
-export default function Page() {
+export default async function Page() {
+  const { t } = await getT();
   return (
     <LegalPage
-      title="Cookies Policy"
-      updated="December 2026"
-      sections={[
-        { heading: "What are cookies", body: "Cookies are small files stored in your browser by websites you visit." },
-        { heading: "How we use them", body: "This site currently sets no tracking or advertising cookies. If analytics are added later this page will be updated and consent requested." },
-        { heading: "Managing cookies", body: "You can block or delete cookies in your browser settings at any time." },
-      ]}
+      title={t("legal.cookies.title")}
+      updated={t("legal.updated")}
+      sections={t("legal.cookies.sections", { returnObjects: true }) as unknown as { heading: string; body: string }[]}
     />
   );
 }

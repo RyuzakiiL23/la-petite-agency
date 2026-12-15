@@ -1,25 +1,14 @@
+"use client";
+
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { FaArrowRight, FaArrowUpRightFromSquare } from "react-icons/fa6";
 import Reveal from "@/components/About/Reveal";
+import { useTranslation } from "react-i18next";
 import { works } from "@/data/works";
+import { localizeWork } from "@/lib/i18n/works";
 
 type Category = keyof typeof works;
-
-const labels: Record<Category, { name: string; blurb: string }> = {
-  websites: {
-    name: "Websites",
-    blurb: "Fast, responsive sites and stores built to turn visitors into customers.",
-  },
-  designs: {
-    name: "Designs",
-    blurb: "Interfaces and design systems that stay consistent as the product grows.",
-  },
-  branding: {
-    name: "Branding",
-    blurb: "Identities that make a small brand impossible to skip.",
-  },
-};
 
 export default function WorkGrid({
   category,
@@ -29,9 +18,14 @@ export default function WorkGrid({
   /** Landing-page mode: compact heading, first two projects, link to the full page. */
   preview?: boolean;
 }) {
-  const all = works[category];
+  const { t } = useTranslation();
+  const all = works[category].map((w) => localizeWork(t, w));
   const items = preview ? all.slice(0, 2) : all;
-  const { name, blurb } = labels[category];
+  const base = `works.categories.${category}`;
+  const name = t(`${base}.name`);
+  const heading = t(`${base}.heading`);
+  const accent = t(`${base}.accent`);
+  const blurb = t(`${base}.blurb`);
 
   return (
     <div className="relative overflow-hidden text-white">
@@ -50,8 +44,8 @@ export default function WorkGrid({
                 / {name.toUpperCase()}
               </p>
               <h2 className="text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight">
-                Selected{" "}
-                <span className="text-primary italic">{name.toLowerCase()}.</span>
+                {heading}{" "}
+                <span className="text-primary italic">{accent}</span>
               </h2>
             </div>
             <p className="text-gray-300 max-w-md">{blurb}</p>
@@ -61,10 +55,13 @@ export default function WorkGrid({
         <section className="relative px-6 md:px-20 pt-24 pb-16 border-b border-white/10">
           <Reveal>
             <p className="font-mono text-sm text-primary mb-6">
-              / {name.toUpperCase()} — {String(items.length).padStart(2, "0")} PROJECTS
+              {t("works.projectsCount", {
+                name: name.toUpperCase(),
+                n: String(items.length).padStart(2, "0"),
+              })}
             </p>
             <h2 className="text-5xl md:text-8xl font-bold leading-[0.95] tracking-tight">
-              Selected <span className="text-primary italic">{name.toLowerCase()}.</span>
+              {heading} <span className="text-primary italic">{accent}</span>
             </h2>
             <p className="mt-8 text-lg text-gray-300 max-w-2xl">{blurb}</p>
           </Reveal>
@@ -107,7 +104,7 @@ export default function WorkGrid({
                     </div>
                     <h3 className="text-3xl md:text-4xl font-bold mb-3 flex items-center gap-3">
                       {project}
-                      <FaArrowRight className="text-xl opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+                      <FaArrowRight className="rtl:-scale-x-100 text-xl opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
                     </h3>
                     <p className="line-clamp-3 text-gray-300 leading-relaxed">
                       {item["The result"]}
@@ -125,8 +122,8 @@ export default function WorkGrid({
               href={preview ? `/${category}` : "/contact"}
               className="flex gap-2 items-center px-6 py-3 rounded-full font-semibold border border-white hover:bg-primary hover:border-primary hover:text-black transition-all"
             >
-              {preview ? `View all ${name.toLowerCase()}` : "Start a project"}{" "}
-              <FaArrowRight />
+              {preview ? t(`${base}.viewAll`) : t("works.startProject")}{" "}
+              <FaArrowRight className="rtl:-scale-x-100" />
             </Link>
           </div>
         </Reveal>

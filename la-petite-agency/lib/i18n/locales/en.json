@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "description": "La Petite Agency designs websites, interfaces and brands that are unskippable.",
+    "titles": {
+      "services": "Services",
+      "contact": "Contact",
+      "about": "About Us",
+      "terms": "Terms of Use",
+      "cookies": "Cookies Policy",
+      "privacy": "Privacy Policy",
+      "notFound": "Not found"
+    },
+    "aboutDescription": "Meet the team behind La Petite Agency: a small studio designing and building websites, interfaces and brands that are impossible to skip."
+  },
+  "nav": {
+    "websites": "WEB SITES",
+    "designs": "DESIGNS",
+    "branding": "BRANDING",
+    "services": "SERVICES",
+    "about": "ABOUT US",
+    "contact": "CONTACT",
+    "openMenu": "Open menu",
+    "logoAlt": "La Petite Agency logo"
+  },
+  "lang": {
+    "label": "Language"
+  },
+  "footer": {
+    "copyright": "© Copyright La Petite Agency 2026, part of {{brand}} Project.",
+    "terms": "Terms of Use",
+    "cookies": "Cookies policy",
+    "privacy": "Privacy Policy",
+    "githubOmar": "Omar on GitHub",
+    "githubHamza": "Hamza on GitHub"
+  },
+  "home": {
+    "tagline1": "WE MAKE BRANDS",
+    "tagline2": "UNSKIPPABLE",
+    "comingSoon": "Coming Soon",
+    "kinds": {
+      "game": "Game of Games",
+      "nft": "NFT Collection",
+      "portal": "Metagame Portal",
+      "ai": "AI Agent"
+    }
+  },
+  "works": {
+    "projectsCount": "/ {{name}} — {{n}} PROJECTS",
+    "startProject": "Start a project",
+    "categories": {
+      "websites": {
+        "name": "Websites",
+        "heading": "Selected",
+        "accent": "websites.",
+        "blurb": "Fast, responsive sites and stores built to turn visitors into customers.",
+        "viewAll": "View all websites"
+      },
+      "designs": {
+        "name": "Designs",
+        "heading": "Selected",
+        "accent": "designs.",
+        "blurb": "Interfaces and design systems that stay consistent as the product grows.",
+        "viewAll": "View all designs"
+      },
+      "branding": {
+        "name": "Branding",
+        "heading": "Selected",
+        "accent": "branding.",
+        "blurb": "Identities that make a small brand impossible to skip.",
+        "viewAll": "View all branding"
+      }
+    },
+    "detail": {
+      "challenge": "The Challenge",
+      "work": "The Work",
+      "result": "The Result",
+      "heroAlt": "{{title}} hero",
+      "challengeAlt": "Challenge visualization",
+      "workAlt": "Work showcase {{n}}",
+      "resultAlt": "Result showcase {{n}}"
+    },
+    "items": {
+      "equibest": {
+        "title": "Equibest – Electric Scooters & Bikes Store",
+        "challenge": "Design a modern e-commerce experience for a store selling electric scooters, electric bikes, and related mobility accessories. The challenge was to present technical specifications such as range, speed, and battery capacity clearly, while keeping the browsing experience energetic and easy to navigate.",
+        "work": "I designed the complete store experience including the landing page, product catalog with filters, product detail pages, and checkout flow. The interface highlights product visuals and key specs, with clear categories for scooters, bikes, and accessories.",
+        "result": "The final design delivers a dynamic and trustworthy shopping experience for customers looking to buy electric mobility products. The structure makes it easy to compare models and find the right ride."
+      },
+      "kaminfo": {
+        "title": "Kaminfo – Computers, TVs & Gaming Store",
+        "challenge": "Design an e-commerce experience for a tech store selling computers, TVs, gaming gear, and other electronics. The challenge was to organize a large and varied catalog so customers can quickly compare products and find what they need.",
+        "work": "I designed the full store including the landing page, category pages, advanced product filtering, detailed product pages with specs, and a streamlined checkout. The design uses a bold, tech-oriented look with a clear hierarchy for promotions and best sellers.",
+        "result": "The final design provides a fast, clear, and modern shopping experience for tech and gaming enthusiasts, with a scalable structure ready for new categories and promotions."
+      },
+      "luxe-furnish": {
+        "title": "LUXE FURNISH – Modern Home Furniture Store",
+        "challenge": "Design a modern and premium e-commerce experience for a home furniture brand that sells stylish furniture for living spaces. The challenge was to create a layout that highlights large furniture pieces such as sofas, dining tables, and beds while maintaining a clean and elegant browsing experience. The interface also needed to help users easily explore different furniture categories and compare materials, styles, and sizes before making a purchase.",
+        "work": "I designed a complete UI system for LUXE FURNISH including a landing page, product catalog, category pages, product detail pages, and a streamlined checkout flow. The design focuses on a luxurious and modern aesthetic using neutral tones, spacious layouts, and high-quality product imagery. I created structured product grids with filtering options for furniture type, material, color, and price, along with detailed product pages that showcase product dimensions, materials, and multiple viewing angles.",
+        "result": "The final design delivers a premium shopping experience for customers looking to furnish their homes with modern furniture. The layout emphasizes product visuals and clear navigation, making it easy for users to explore collections and find the right pieces for their space. The modular design system also makes the store scalable for future features such as curated room collections, interior inspiration galleries, and seasonal furniture collections."
+      },
+      "verdant-home": {
+        "title": "Verdant Home – Indoor Plant Store",
+        "challenge": "Create a modern e-commerce experience for a home plant store that sells indoor plants such as mini cactus, succulents, monstera, snake plants, and decorative flowers. The main challenge was designing a calm and nature-inspired interface that makes browsing plants easy while helping users quickly understand plant care requirements like light, watering, and size before purchasing.",
+        "work": "I designed a complete UI system for Verdant Home including a landing page, product catalog, category pages, product detail pages, and a streamlined checkout flow. The design uses soft green and earthy tones to reflect the brand’s natural identity. I created a product grid with filtering for plant type, light needs, and price, as well as detailed product pages that include care instructions, plant size information, and related plant recommendations.",
+        "result": "The final design delivers a clean and intuitive shopping experience for plant lovers looking to decorate their homes with greenery. The structure makes it easy to discover different types of indoor plants while also educating customers about plant care. The minimal aesthetic and consistent component system make the design scalable for future features such as plant bundles, care guides, and subscription boxes."
+      },
+      "FitTrack": {
+        "title": "FitTrack – Fitness Tracking Dashboard",
+        "challenge": "Create an intuitive dashboard for a fitness tracking platform that helps users monitor workouts, track progress, and manage health goals. The challenge was designing a clear interface that presents complex data like activity stats, workout history, and progress charts without overwhelming the user.",
+        "work": "I designed a responsive dashboard with key sections such as activity overview, workout tracking, progress analytics, and goal management. The interface includes data visualizations for steps, calories burned, and workout duration. I focused on creating clear navigation and modular dashboard widgets so users can easily view their performance and stay motivated.",
+        "result": "The final design provides users with a clear and motivating way to track their fitness journey. The dashboard organizes important metrics into easy-to-read visual components, making it simple to monitor progress and maintain fitness goals. The scalable layout allows future integration with wearable devices and additional health tracking features."
+      }
+    }
+  },
+  "services": {
+    "heading": "Services",
+    "intro": "Three things, done well. Pick one or combine them.",
+    "list": {
+      "websites": {
+        "title": "Websites",
+        "text": "Fast, responsive sites built with Next.js, from marketing pages to full stores.",
+        "items": ["Design to code", "E-commerce", "Animation and 3D", "SEO and performance"]
+      },
+      "designs": {
+        "title": "Designs",
+        "text": "Interfaces and design systems that stay consistent as the product grows.",
+        "items": ["UI and UX design", "Dashboards", "Prototypes", "Design systems"]
+      },
+      "branding": {
+        "title": "Branding",
+        "text": "Identities that make a small brand impossible to skip.",
+        "items": ["Logo and identity", "Visual language", "Brand guidelines", "Social assets"]
+      }
+    },
+    "howWeWork": "How we work",
+    "steps": [
+      { "title": "Discover", "text": "We learn your goals, audience and constraints." },
+      { "title": "Design", "text": "Concepts, then refined screens you can react to." },
+      { "title": "Build", "text": "Production-ready code with motion and polish." },
+      { "title": "Launch", "text": "Testing, handover and support after go-live." }
+    ],
+    "cta": "Start a project"
+  },
+  "about": {
+    "srTitle": "About La Petite Agency",
+    "label": "/ ABOUT US",
+    "headline1": "Building the",
+    "headline2": "future of",
+    "headlineAccent": "e-commerce.",
+    "intro": [
+      "At La Petite Agency, we're building the future of e-commerce and digital brands through innovative technology and user-centric design.",
+      "Founded with a vision to empower businesses in the digital age, we combine powerful functionality with a seamless user experience.",
+      "Our commitment to excellence drives us to keep evolving, so our clients stay ahead in a competitive digital marketplace."
+    ],
+    "teamHeading": "The team",
+    "linkedinLabel": "{{name}} on LinkedIn",
+    "githubLabel": "{{name}} on GitHub",
+    "team": [
+      {
+        "title": "Chief Executive Officer",
+        "tagline": "Visionary leader shaping the future of e-commerce",
+        "bio": "Omar leads the agency with a passionate vision for transforming e-commerce. Combining expertise in business strategy with deep technical knowledge, he drives the company's direction and growth. His commitment to innovation and user-centered design sets the standard for everything we ship."
+      },
+      {
+        "title": "Co-founder",
+        "tagline": "Technical visionary driving our innovative solutions",
+        "bio": "As co-founder, Hamza brings extensive technical expertise and innovative vision. His background in software engineering and system architecture has been instrumental in building robust, scalable infrastructure. His leadership in technical strategy keeps us at the forefront of e-commerce technology."
+      }
+    ],
+    "whyHeading": "Why choose us",
+    "whyIntro": "We combine technical excellence with business insight to deliver exceptional e-commerce solutions.",
+    "expertise": [
+      {
+        "title": "Innovation at Core",
+        "text": "Leveraging cutting-edge technology to create future-proof e-commerce solutions that drive business growth."
+      },
+      {
+        "title": "Customer-First Approach",
+        "text": "Every feature and decision is guided by our commitment to delivering exceptional user experiences."
+      },
+      {
+        "title": "Enterprise-Grade Platform",
+        "text": "Built for reliability, security and scalability to support businesses of all sizes."
+      }
+    ],
+    "cta": "Start a project"
+  },
+  "contact": {
+    "heading": "Let's talk",
+    "intro": "Tell us what you're building. We reply within two working days.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "projectType": "Project type",
+      "selectAll": "(select all that apply)",
+      "budget": "Budget (optional)",
+      "budgetPlaceholder": "e.g. 3,000 – 5,000",
+      "message": "Tell us about it",
+      "continueWith": "Continue with",
+      "whatsapp": "WhatsApp",
+      "emailChannel": "Email",
+      "send": "Send message",
+      "sending": "Sending…",
+      "types": {
+        "Website": "Website",
+        "Design": "Design",
+        "Branding": "Branding",
+        "Not sure yet": "Not sure yet"
+      }
+    },
+    "sent": {
+      "title": "Thanks!",
+      "whatsapp1": "WhatsApp should have opened with your details as the first message. Press send there to start the conversation. If nothing opened,",
+      "whatsappLink": "open WhatsApp directly",
+      "email1": "Your message was sent. We'll reply to",
+      "emailYour": "your email",
+      "email2": "within two working days.",
+      "again": "Edit and send again"
+    },
+    "errors": {
+      "generic": "Something went wrong.",
+      "not_configured": "Email is not configured.",
+      "rate_limited": "Too many requests. Try again later.",
+      "invalid_request": "Invalid request.",
+      "invalid_fields": "Please fill in name, a valid email and a message.",
+      "send_failed": "Could not send the message.",
+      "alsoWhatsapp": "You can also reach us on WhatsApp."
+    }
+  },
+  "legal": {
+    "lastUpdated": "Last updated: {{date}}",
+    "updated": "December 2026",
+    "terms": {
+      "title": "Terms of Use",
+      "sections": [
+        { "heading": "Using this site", "body": "By browsing this website you agree to these terms. The content is provided for information about La Petite Agency and its work." },
+        { "heading": "Intellectual property", "body": "Portfolio work, images and text are owned by La Petite Agency or its clients and may not be copied or reused without written permission." },
+        { "heading": "Liability", "body": "We aim to keep the site accurate and available but provide it as is, without warranties of any kind." },
+        { "heading": "Contact", "body": "Questions about these terms can be sent through the contact page." }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies Policy",
+      "sections": [
+        { "heading": "What are cookies", "body": "Cookies are small files stored in your browser by websites you visit." },
+        { "heading": "How we use them", "body": "This site currently sets no tracking or advertising cookies, only a cookie remembering your language choice. If analytics are added later this page will be updated and consent requested." },
+        { "heading": "Managing cookies", "body": "You can block or delete cookies in your browser settings at any time." }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        { "heading": "What we collect", "body": "If you contact us we receive the details you send, such as your name, email address and message. We do not sell personal data." },
+        { "heading": "How we use it", "body": "We use your details only to reply to your enquiry and to manage the resulting project." },
+        { "heading": "Your rights", "body": "You can ask us to access, correct or delete the personal data we hold about you at any time via the contact page." }
+      ]
+    }
+  }
+}

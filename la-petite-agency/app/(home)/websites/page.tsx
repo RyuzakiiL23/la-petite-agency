@@ -6,7 +6,7 @@ export default function page() {
   return (
     <div>
       {/* hero */}
-      <div className="h-full w-full mb-20 flex justify-center sticky top-24 md:top-10">
+      <div dir="ltr" className="h-full w-full mb-20 flex justify-center sticky top-24 md:top-10">
         <div className="flex flex-col items-center mx-auto text-7xl md:text-9xl font-bold">
           <div className=" text-white">WEBSITES</div>
           <div className=" text-white">THAT</div>

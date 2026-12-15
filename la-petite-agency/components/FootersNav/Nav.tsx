@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -15,8 +15,11 @@ import {
 } from "@/components/ui/sheet";
 import { FaBars } from "react-icons/fa6";
 import NavButtons from "../utils/NavButtons";
+import LanguageSwitcher from "../LanguageSwitcher";
+import { useTranslation } from "react-i18next";
 
 export default function Nav() {
+  const { t } = useTranslation();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -28,15 +31,16 @@ export default function Nav() {
 
   return (
     <div className="absolute top-0 left-0 w-full z-50">
-      <div className="flex items-center justify-between w-full md:p-10 p-4">
+      <div dir="ltr" className="flex items-center justify-between w-full md:p-10 p-4">
         <Link href="/">
           <Image
             src="/images/LogoDark.png"
-            alt="Logo"
+            alt={t("nav.logoAlt")}
             width={140}
             height={140}
           />
         </Link>
+        <LanguageSwitcher className="absolute top-4 right-[88px] md:top-10 md:right-[112px] z-50 h-14" />
         <Sheet>
           <SheetTrigger asChild>
             <Button
@@ -46,6 +50,7 @@ export default function Nav() {
                   : "hover:text-black"
               }`}
               variant="menu"
+              aria-label={t("nav.openMenu")}
             >
               <FaBars />
             </Button>
@@ -55,40 +60,40 @@ export default function Nav() {
               <SheetTitle></SheetTitle>
               <SheetDescription></SheetDescription>
             </SheetHeader>
-            <div className="h-full w-full flex flex-col justify-center text-4xl text-[#332E4D] space-y-5 pl-14">
+            <div className="h-full w-full flex flex-col justify-center text-4xl text-[#332E4D] space-y-5 ps-14">
               <SheetClose asChild>
                 <Link href="/websites">
-                  <NavButtons tx="WEB SITES" iconSize="text-2xl" />
+                  <NavButtons tx={t("nav.websites")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
                 <Link href="/designs">
-                  <NavButtons tx="DESIGNS" iconSize="text-2xl" />
+                  <NavButtons tx={t("nav.designs")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
                 <Link href="/branding">
-                  <NavButtons tx="BRANDING" iconSize="text-2xl" />
+                  <NavButtons tx={t("nav.branding")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
                 <Link href="/services">
-                  <NavButtons tx="SERVICES" iconSize="text-2xl" />
+                  <NavButtons tx={t("nav.services")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
                 <Link href="/about">
-                  <NavButtons tx="ABOUT US" iconSize="text-2xl" />
+                  <NavButtons tx={t("nav.about")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
                 <Link href="/contact">
-                  <NavButtons tx="CONTACT" iconSize="text-2xl" />
+                  <NavButtons tx={t("nav.contact")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
             </div>

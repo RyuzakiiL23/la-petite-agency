@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "description": "La Petite Agency conçoit des sites web, des interfaces et des marques impossibles à ignorer.",
+    "titles": {
+      "services": "Services",
+      "contact": "Contact",
+      "about": "À propos",
+      "terms": "Conditions d'utilisation",
+      "cookies": "Politique de cookies",
+      "privacy": "Politique de confidentialité",
+      "notFound": "Introuvable"
+    },
+    "aboutDescription": "Découvrez l'équipe derrière La Petite Agency : un petit studio qui conçoit et développe des sites web, des interfaces et des marques impossibles à ignorer."
+  },
+  "nav": {
+    "websites": "SITES WEB",
+    "designs": "DESIGNS",
+    "branding": "BRANDING",
+    "services": "SERVICES",
+    "about": "À PROPOS",
+    "contact": "CONTACT",
+    "openMenu": "Ouvrir le menu",
+    "logoAlt": "Logo de La Petite Agency"
+  },
+  "lang": {
+    "label": "Langue"
+  },
+  "footer": {
+    "copyright": "© Copyright La Petite Agency 2026, un projet {{brand}}.",
+    "terms": "Conditions d'utilisation",
+    "cookies": "Politique de cookies",
+    "privacy": "Politique de confidentialité",
+    "githubOmar": "Omar sur GitHub",
+    "githubHamza": "Hamza sur GitHub"
+  },
+  "home": {
+    "tagline1": "NOUS RENDONS LES MARQUES",
+    "tagline2": "IMPOSSIBLES À IGNORER",
+    "comingSoon": "Bientôt disponible",
+    "kinds": {
+      "game": "Jeu des jeux",
+      "nft": "Collection NFT",
+      "portal": "Portail Metagame",
+      "ai": "Agent IA"
+    }
+  },
+  "works": {
+    "projectsCount": "/ {{name}} — {{n}} PROJETS",
+    "startProject": "Démarrer un projet",
+    "categories": {
+      "websites": {
+        "name": "Sites web",
+        "heading": "Nos",
+        "accent": "sites web.",
+        "blurb": "Des sites et boutiques rapides et responsives, conçus pour transformer les visiteurs en clients.",
+        "viewAll": "Voir tous les sites web"
+      },
+      "designs": {
+        "name": "Designs",
+        "heading": "Nos",
+        "accent": "designs.",
+        "blurb": "Des interfaces et des design systems qui restent cohérents à mesure que le produit grandit.",
+        "viewAll": "Voir tous les designs"
+      },
+      "branding": {
+        "name": "Branding",
+        "heading": "Notre",
+        "accent": "branding.",
+        "blurb": "Des identités qui rendent une petite marque impossible à ignorer.",
+        "viewAll": "Voir tout le branding"
+      }
+    },
+    "detail": {
+      "challenge": "Le défi",
+      "work": "Le travail",
+      "result": "Le résultat",
+      "heroAlt": "Visuel principal de {{title}}",
+      "challengeAlt": "Illustration du défi",
+      "workAlt": "Aperçu du travail {{n}}",
+      "resultAlt": "Aperçu du résultat {{n}}"
+    },
+    "items": {
+      "equibest": {
+        "title": "Equibest – Boutique de trottinettes et vélos électriques",
+        "challenge": "Concevoir une expérience e-commerce moderne pour une boutique qui vend des trottinettes électriques, des vélos électriques et les accessoires de mobilité associés. Le défi était de présenter clairement les caractéristiques techniques comme l'autonomie, la vitesse et la capacité de la batterie, tout en gardant une navigation dynamique et facile.",
+        "work": "J'ai conçu l'expérience complète de la boutique : page d'accueil, catalogue de produits avec filtres, pages produit et tunnel de paiement. L'interface met en avant les visuels des produits et leurs principales caractéristiques, avec des catégories claires pour les trottinettes, les vélos et les accessoires.",
+        "result": "Le design final offre une expérience d'achat dynamique et rassurante aux clients qui souhaitent acheter des produits de mobilité électrique. La structure facilite la comparaison des modèles et le choix du bon véhicule."
+      },
+      "kaminfo": {
+        "title": "Kaminfo – Boutique d'ordinateurs, TV et gaming",
+        "challenge": "Concevoir une expérience e-commerce pour une boutique high-tech qui vend des ordinateurs, des téléviseurs, du matériel de gaming et d'autres appareils électroniques. Le défi était d'organiser un catalogue vaste et varié afin que les clients puissent comparer rapidement les produits et trouver ce dont ils ont besoin.",
+        "work": "J'ai conçu la boutique complète : page d'accueil, pages de catégories, filtrage avancé des produits, pages produit détaillées avec caractéristiques et un paiement simplifié. Le design adopte un style audacieux et technologique, avec une hiérarchie claire pour les promotions et les meilleures ventes.",
+        "result": "Le design final offre une expérience d'achat rapide, claire et moderne aux passionnés de technologie et de gaming, avec une structure évolutive prête à accueillir de nouvelles catégories et promotions."
+      },
+      "luxe-furnish": {
+        "title": "LUXE FURNISH – Boutique de mobilier d'intérieur moderne",
+        "challenge": "Concevoir une expérience e-commerce moderne et haut de gamme pour une marque de mobilier qui propose des meubles élégants pour les espaces de vie. Le défi était de créer une mise en page qui met en valeur les grandes pièces comme les canapés, les tables à manger et les lits, tout en gardant une navigation épurée et élégante. L'interface devait aussi aider les utilisateurs à explorer facilement les différentes catégories de meubles et à comparer matériaux, styles et dimensions avant d'acheter.",
+        "work": "J'ai conçu un système d'interface complet pour LUXE FURNISH : page d'accueil, catalogue de produits, pages de catégories, pages produit et un paiement simplifié. Le design privilégie une esthétique luxueuse et moderne, avec des tons neutres, des mises en page aérées et des visuels produit de grande qualité. J'ai créé des grilles de produits structurées avec des filtres par type de meuble, matériau, couleur et prix, ainsi que des pages produit détaillées présentant les dimensions, les matériaux et plusieurs angles de vue.",
+        "result": "Le design final offre une expérience d'achat haut de gamme aux clients qui souhaitent meubler leur maison avec du mobilier moderne. La mise en page met l'accent sur les visuels des produits et une navigation claire, ce qui permet d'explorer facilement les collections et de trouver les pièces adaptées à son espace. Le design system modulaire rend aussi la boutique évolutive pour de futures fonctionnalités comme des collections par pièce, des galeries d'inspiration déco et des collections saisonnières."
+      },
+      "verdant-home": {
+        "title": "Verdant Home – Boutique de plantes d'intérieur",
+        "challenge": "Créer une expérience e-commerce moderne pour une boutique de plantes d'intérieur qui vend des mini cactus, des succulentes, des monstera, des sansevierias et des fleurs décoratives. Le principal défi était de concevoir une interface apaisante, inspirée de la nature, qui facilite la navigation tout en aidant les utilisateurs à comprendre rapidement les besoins d'entretien des plantes (lumière, arrosage, taille) avant d'acheter.",
+        "work": "J'ai conçu un système d'interface complet pour Verdant Home : page d'accueil, catalogue de produits, pages de catégories, pages produit et un paiement simplifié. Le design utilise des verts doux et des tons terreux pour refléter l'identité naturelle de la marque. J'ai créé une grille de produits avec des filtres par type de plante, besoin en lumière et prix, ainsi que des pages produit détaillées incluant les conseils d'entretien, la taille de la plante et des recommandations de plantes associées.",
+        "result": "Le design final offre une expérience d'achat claire et intuitive aux amoureux des plantes qui veulent décorer leur maison avec de la verdure. La structure permet de découvrir facilement différents types de plantes d'intérieur tout en informant les clients sur leur entretien. L'esthétique minimaliste et le système de composants cohérent rendent le design évolutif pour de futures fonctionnalités comme des packs de plantes, des guides d'entretien et des box par abonnement."
+      },
+      "FitTrack": {
+        "title": "FitTrack – Tableau de bord de suivi sportif",
+        "challenge": "Créer un tableau de bord intuitif pour une plateforme de suivi sportif qui aide les utilisateurs à suivre leurs séances, mesurer leurs progrès et gérer leurs objectifs de santé. Le défi était de concevoir une interface claire qui présente des données complexes (statistiques d'activité, historique des séances, graphiques de progression) sans submerger l'utilisateur.",
+        "work": "J'ai conçu un tableau de bord responsive avec des sections clés : aperçu de l'activité, suivi des séances, analyse des progrès et gestion des objectifs. L'interface inclut des visualisations de données pour les pas, les calories brûlées et la durée des séances. Je me suis concentré sur une navigation claire et des widgets modulaires pour que les utilisateurs visualisent facilement leurs performances et restent motivés.",
+        "result": "Le design final offre aux utilisateurs un moyen clair et motivant de suivre leur parcours sportif. Le tableau de bord organise les indicateurs importants en composants visuels faciles à lire, ce qui simplifie le suivi des progrès et le maintien des objectifs. La mise en page évolutive permet une future intégration avec des objets connectés et de nouvelles fonctions de suivi de la santé."
+      }
+    }
+  },
+  "services": {
+    "heading": "Services",
+    "intro": "Trois choses, bien faites. Choisissez-en une ou combinez-les.",
+    "list": {
+      "websites": {
+        "title": "Sites web",
+        "text": "Des sites rapides et responsives construits avec Next.js, des pages marketing aux boutiques complètes.",
+        "items": ["Du design au code", "E-commerce", "Animation et 3D", "SEO et performance"]
+      },
+      "designs": {
+        "title": "Designs",
+        "text": "Des interfaces et des design systems qui restent cohérents à mesure que le produit grandit.",
+        "items": ["Design UI et UX", "Tableaux de bord", "Prototypes", "Design systems"]
+      },
+      "branding": {
+        "title": "Branding",
+        "text": "Des identités qui rendent une petite marque impossible à ignorer.",
+        "items": ["Logo et identité", "Langage visuel", "Charte graphique", "Contenus pour les réseaux sociaux"]
+      }
+    },
+    "howWeWork": "Notre méthode",
+    "steps": [
+      { "title": "Découverte", "text": "Nous comprenons vos objectifs, votre audience et vos contraintes." },
+      { "title": "Design", "text": "Des concepts, puis des écrans affinés sur lesquels vous pouvez réagir." },
+      { "title": "Développement", "text": "Du code prêt pour la production, avec animations et soin du détail." },
+      { "title": "Lancement", "text": "Tests, livraison et accompagnement après la mise en ligne." }
+    ],
+    "cta": "Démarrer un projet"
+  },
+  "about": {
+    "srTitle": "À propos de La Petite Agency",
+    "label": "/ À PROPOS",
+    "headline1": "Construire",
+    "headline2": "l'avenir du",
+    "headlineAccent": "e-commerce.",
+    "intro": [
+      "Chez La Petite Agency, nous construisons l'avenir du e-commerce et des marques digitales grâce à une technologie innovante et un design centré sur l'utilisateur.",
+      "Fondée avec la volonté de donner aux entreprises les moyens d'agir à l'ère du numérique, notre agence allie des fonctionnalités puissantes à une expérience utilisateur fluide.",
+      "Notre exigence d'excellence nous pousse à évoluer en permanence, afin que nos clients gardent une longueur d'avance sur un marché numérique concurrentiel."
+    ],
+    "teamHeading": "L'équipe",
+    "linkedinLabel": "{{name}} sur LinkedIn",
+    "githubLabel": "{{name}} sur GitHub",
+    "team": [
+      {
+        "title": "Directeur général",
+        "tagline": "Un leader visionnaire qui façonne l'avenir du e-commerce",
+        "bio": "Omar dirige l'agence avec une vision passionnée de la transformation du e-commerce. Alliant expertise en stratégie d'entreprise et solides connaissances techniques, il guide l'orientation et la croissance de la société. Son engagement pour l'innovation et le design centré sur l'utilisateur définit le standard de tout ce que nous livrons."
+      },
+      {
+        "title": "Cofondateur",
+        "tagline": "Un visionnaire technique à l'origine de nos solutions innovantes",
+        "bio": "En tant que cofondateur, Hamza apporte une vaste expertise technique et une vision innovante. Son parcours en génie logiciel et en architecture de systèmes a été déterminant pour bâtir une infrastructure robuste et évolutive. Son leadership en stratégie technique nous maintient à la pointe des technologies du e-commerce."
+      }
+    ],
+    "whyHeading": "Pourquoi nous choisir",
+    "whyIntro": "Nous associons excellence technique et sens du business pour proposer des solutions e-commerce exceptionnelles.",
+    "expertise": [
+      {
+        "title": "L'innovation au cœur",
+        "text": "Nous exploitons des technologies de pointe pour créer des solutions e-commerce pérennes qui font croître votre activité."
+      },
+      {
+        "title": "Le client d'abord",
+        "text": "Chaque fonctionnalité et chaque décision sont guidées par notre engagement à offrir des expériences utilisateur exceptionnelles."
+      },
+      {
+        "title": "Une plateforme de niveau entreprise",
+        "text": "Conçue pour la fiabilité, la sécurité et l'évolutivité, afin de soutenir les entreprises de toutes tailles."
+      }
+    ],
+    "cta": "Démarrer un projet"
+  },
+  "contact": {
+    "heading": "Parlons-en",
+    "intro": "Dites-nous ce que vous construisez. Nous répondons sous deux jours ouvrés.",
+    "form": {
+      "name": "Nom",
+      "namePlaceholder": "Votre nom",
+      "email": "E-mail",
+      "emailPlaceholder": "vous@entreprise.com",
+      "projectType": "Type de projet",
+      "selectAll": "(plusieurs choix possibles)",
+      "budget": "Budget (facultatif)",
+      "budgetPlaceholder": "ex. 3 000 – 5 000",
+      "message": "Parlez-nous de votre projet",
+      "continueWith": "Continuer avec",
+      "whatsapp": "WhatsApp",
+      "emailChannel": "E-mail",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "types": {
+        "Website": "Site web",
+        "Design": "Design",
+        "Branding": "Branding",
+        "Not sure yet": "Pas encore sûr"
+      }
+    },
+    "sent": {
+      "title": "Merci !",
+      "whatsapp1": "WhatsApp devrait s'être ouvert avec vos informations comme premier message. Appuyez sur envoyer pour démarrer la conversation. Si rien ne s'est ouvert,",
+      "whatsappLink": "ouvrez WhatsApp directement",
+      "email1": "Votre message a bien été envoyé. Nous répondrons à",
+      "emailYour": "votre adresse e-mail",
+      "email2": "sous deux jours ouvrés.",
+      "again": "Modifier et renvoyer"
+    },
+    "errors": {
+      "generic": "Une erreur est survenue.",
+      "not_configured": "L'envoi d'e-mails n'est pas configuré.",
+      "rate_limited": "Trop de requêtes. Réessayez plus tard.",
+      "invalid_request": "Requête invalide.",
+      "invalid_fields": "Veuillez renseigner votre nom, une adresse e-mail valide et un message.",
+      "send_failed": "Impossible d'envoyer le message.",
+      "alsoWhatsapp": "Vous pouvez aussi nous joindre sur WhatsApp."
+    }
+  },
+  "legal": {
+    "lastUpdated": "Dernière mise à jour : {{date}}",
+    "updated": "décembre 2026",
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "sections": [
+        { "heading": "Utilisation du site", "body": "En naviguant sur ce site, vous acceptez ces conditions. Le contenu est fourni à titre d'information sur La Petite Agency et ses réalisations." },
+        { "heading": "Propriété intellectuelle", "body": "Les réalisations, images et textes du portfolio appartiennent à La Petite Agency ou à ses clients et ne peuvent être copiés ou réutilisés sans autorisation écrite." },
+        { "heading": "Responsabilité", "body": "Nous nous efforçons de maintenir le site exact et disponible, mais il est fourni « tel quel », sans garantie d'aucune sorte." },
+        { "heading": "Contact", "body": "Les questions concernant ces conditions peuvent être envoyées via la page de contact." }
+      ]
+    },
+    "cookies": {
+      "title": "Politique de cookies",
+      "sections": [
+        { "heading": "Qu'est-ce qu'un cookie", "body": "Les cookies sont de petits fichiers enregistrés dans votre navigateur par les sites que vous visitez." },
+        { "heading": "Comment nous les utilisons", "body": "Ce site ne dépose actuellement aucun cookie de suivi ou publicitaire, uniquement un cookie qui mémorise votre choix de langue. Si des outils d'analyse sont ajoutés plus tard, cette page sera mise à jour et votre consentement sera demandé." },
+        { "heading": "Gérer les cookies", "body": "Vous pouvez bloquer ou supprimer les cookies à tout moment dans les paramètres de votre navigateur." }
+      ]
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "sections": [
+        { "heading": "Ce que nous collectons", "body": "Si vous nous contactez, nous recevons les informations que vous envoyez, comme votre nom, votre adresse e-mail et votre message. Nous ne vendons pas de données personnelles." },
+        { "heading": "Comment nous les utilisons", "body": "Nous utilisons vos informations uniquement pour répondre à votre demande et gérer le projet qui en découle." },
+        { "heading": "Vos droits", "body": "Vous pouvez à tout moment nous demander d'accéder aux données personnelles que nous détenons à votre sujet, de les corriger ou de les supprimer, via la page de contact." }
+      ]
+    }
+  }
+}

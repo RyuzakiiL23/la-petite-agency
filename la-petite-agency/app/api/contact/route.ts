@@ -23,19 +23,19 @@ export async function POST(req: Request) {
   const to = process.env.CONTACT_TO_EMAIL ?? process.env.NEXT_PUBLIC_CONTACT_EMAIL;
   if (!apiKey || !to) {
     console.error("Contact API: RESEND_API_KEY or CONTACT_TO_EMAIL is missing");
-    return NextResponse.json({ error: "Email is not configured." }, { status: 500 });
+    return NextResponse.json({ error: "Email is not configured.", code: "not_configured" }, { status: 500 });
   }
 
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
   if (limited(ip)) {
-    return NextResponse.json({ error: "Too many requests. Try again later." }, { status: 429 });
+    return NextResponse.json({ error: "Too many requests. Try again later.", code: "rate_limited" }, { status: 429 });
   }
 
   let body: Record<string, unknown>;
   try {
     body = await req.json();
   } catch {
-    return NextResponse.json({ error: "Invalid request." }, { status: 400 });
+    return NextResponse.json({ error: "Invalid request.", code: "invalid_request" }, { status: 400 });
   }
 
   // Honeypot: bots fill hidden fields. Pretend success.
@@ -49,7 +49,7 @@ export async function POST(req: Request) {
   const message = get("message");
 
   if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return NextResponse.json({ error: "Please fill in name, a valid email and a message." }, { status: 400 });
+    return NextResponse.json({ error: "Please fill in name, a valid email and a message.", code: "invalid_fields" }, { status: 400 });
   }
 
   const resend = new Resend(apiKey);
@@ -70,7 +70,7 @@ export async function POST(req: Request) {
 
   if (error) {
     console.error("Resend error:", error);
-    return NextResponse.json({ error: "Could not send the message." }, { status: 502 });
+    return NextResponse.json({ error: "Could not send the message.", code: "send_failed" }, { status: 502 });
   }
   return NextResponse.json({ ok: true });
 }

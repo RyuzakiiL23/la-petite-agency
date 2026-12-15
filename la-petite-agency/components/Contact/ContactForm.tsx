@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { site } from "@/data/site";
 
 const projectTypes = ["Website", "Design", "Branding", "Not sure yet"];
@@ -8,10 +9,12 @@ const projectTypes = ["Website", "Design", "Branding", "Not sure yet"];
 function Dropdown({
   name,
   options,
+  labels,
   className,
 }: {
   name: string;
   options: string[];
+  labels: Record<string, string>;
   className: string;
 }) {
   const [open, setOpen] = useState(false);
@@ -66,11 +69,11 @@ function Dropdown({
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
         onKeyDown={onKeyDown}
-        className={`${className} flex items-center justify-between text-left cursor-pointer ${
+        className={`${className} flex items-center justify-between text-start cursor-pointer ${
           open ? "border-primary" : ""
         }`}
       >
-        <span className="truncate pr-2">{value}</span>
+        <span className="truncate pe-2">{selected.length ? options.filter((o) => selected.includes(o)).map((o) => labels[o] ?? o).join(", ") : ""}</span>
         <svg
           className={`h-4 w-4 text-gray-400 transition-transform ${open ? "rotate-180" : ""}`}
           viewBox="0 0 20 20"
@@ -98,7 +101,7 @@ function Dropdown({
                 i === active ? "bg-primary text-black" : "text-white"
               }`}
             >
-              {o}
+              {labels[o] ?? o}
               <span
                 aria-hidden
                 className={`flex h-4 w-4 items-center justify-center rounded border text-[10px] leading-none ${
@@ -122,6 +125,7 @@ function Dropdown({
 }
 
 export default function ContactForm() {
+  const { t } = useTranslation();
   const hasWhatsapp = site.whatsapp.length > 0;
   const [channel, setChannel] = useState<"email" | "whatsapp">(
     hasWhatsapp ? "whatsapp" : "email",
@@ -175,12 +179,20 @@ export default function ContactForm() {
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error ?? "Something went wrong.");
+      if (!res.ok) throw new Error(data.code ?? "generic");
       setSent("email");
     } catch (err) {
+      const code = err instanceof Error ? err.message : "generic";
+      const known = [
+        "not_configured",
+        "rate_limited",
+        "invalid_request",
+        "invalid_fields",
+        "send_failed",
+      ].includes(code);
       setError(
-        `${err instanceof Error ? err.message : "Something went wrong."}${
-          hasWhatsapp ? " You can also reach us on WhatsApp." : ""
+        `${t(`contact.errors.${known ? code : "generic"}`)}${
+          hasWhatsapp ? ` ${t("contact.errors.alsoWhatsapp")}` : ""
         }`,
       );
     } finally {
@@ -194,26 +206,25 @@ export default function ContactForm() {
   if (sent) {
     return (
       <div className="rounded-2xl border border-white/20 p-8 text-white space-y-4">
-        <h2 className="text-3xl font-bold">Thanks!</h2>
+        <h2 className="text-3xl font-bold">{t("contact.sent.title")}</h2>
         {sent === "whatsapp" ? (
           <p className="text-gray-300">
-            WhatsApp should have opened with your details as the first message.
-            Press send there to start the conversation. If nothing opened,{" "}
+            {t("contact.sent.whatsapp1")}{" "}
             <a
               className="underline"
               href={`https://wa.me/${site.whatsapp}`}
               target="_blank"
               rel="noopener noreferrer"
             >
-              open WhatsApp directly
+              {t("contact.sent.whatsappLink")}
             </a>
             .
           </p>
         ) : (
           <p className="text-gray-300">
-            Your message was sent. We&apos;ll reply to {" "}
-            <span className="underline">your email</span> within two working
-            days.
+            {t("contact.sent.email1")}{" "}
+            <span className="underline">{t("contact.sent.emailYour")}</span>{" "}
+            {t("contact.sent.email2")}
           </p>
         )}
         <button
@@ -221,7 +232,7 @@ export default function ContactForm() {
           onClick={() => setSent(null)}
           className="text-sm underline text-gray-400 cursor-pointer"
         >
-          Edit and send again
+          {t("contact.sent.again")}
         </button>
       </div>
     );
@@ -231,26 +242,33 @@ export default function ContactForm() {
     <form onSubmit={onSubmit} className="space-y-5 text-white">
       <div className="grid gap-5 md:grid-cols-2">
         <label className="block">
-          <span className="text-sm text-gray-400">Name</span>
-          <input name="name" required className={field} placeholder="Your name" />
+          <span className="text-sm text-gray-400">{t("contact.form.name")}</span>
+          <input name="name" required className={field} placeholder={t("contact.form.namePlaceholder")} />
         </label>
         <label className="block">
-          <span className="text-sm text-gray-400">Email</span>
-          <input name="email" type="email" required className={field} placeholder="you@company.com" />
+          <span className="text-sm text-gray-400">{t("contact.form.email")}</span>
+          <input name="email" type="email" required dir="ltr" className={`${field} text-start`} placeholder={t("contact.form.emailPlaceholder")} />
         </label>
       </div>
       <div className="grid gap-5 md:grid-cols-2">
         <div className="block">
-          <span className="text-sm text-gray-400">Project type <span className="text-gray-500">(select all that apply)</span></span>
-          <Dropdown name="type" options={projectTypes} className={field} />
+          <span className="text-sm text-gray-400">{t("contact.form.projectType")} <span className="text-gray-500">{t("contact.form.selectAll")}</span></span>
+          <Dropdown
+            name="type"
+            options={projectTypes}
+            labels={Object.fromEntries(
+              projectTypes.map((p) => [p, t(`contact.form.types.${p}`)]),
+            )}
+            className={field}
+          />
         </div>
         <label className="block">
-          <span className="text-sm text-gray-400">Budget (optional)</span>
-          <input name="budget" className={field} placeholder="e.g. 3,000 – 5,000" />
+          <span className="text-sm text-gray-400">{t("contact.form.budget")}</span>
+          <input name="budget" className={field} placeholder={t("contact.form.budgetPlaceholder")} />
         </label>
       </div>
       <label className="block">
-        <span className="text-sm text-gray-400">Tell us about it</span>
+        <span className="text-sm text-gray-400">{t("contact.form.message")}</span>
         <textarea name="message" required rows={6} minLength={10} className={field} />
       </label>
       <input
@@ -261,13 +279,13 @@ export default function ContactForm() {
         className="hidden"
       />
       <fieldset className="space-y-2">
-        <legend className="text-sm text-gray-400 mb-2">Continue with</legend>
+        <legend className="text-sm text-gray-400 mb-2">{t("contact.form.continueWith")}</legend>
         <div className="flex gap-3">
           {(hasWhatsapp ? (["whatsapp", "email"] as const) : (["email"] as const)).map(
             (c) => (
               <label
                 key={c}
-                className={`cursor-pointer rounded-full border px-5 py-2 text-sm capitalize transition-colors ${
+                className={`cursor-pointer rounded-full border px-5 py-2 text-sm transition-colors ${
                   channel === c
                     ? "border-primary bg-primary text-black"
                     : "border-white/30 hover:border-white"
@@ -281,7 +299,7 @@ export default function ContactForm() {
                   onChange={() => setChannel(c)}
                   className="sr-only"
                 />
-                {c === "whatsapp" ? "WhatsApp" : "Email"}
+                {c === "whatsapp" ? t("contact.form.whatsapp") : t("contact.form.emailChannel")}
               </label>
             ),
           )}
@@ -297,7 +315,7 @@ export default function ContactForm() {
         disabled={sending}
         className="px-8 py-3 rounded-full font-semibold border border-white hover:bg-primary hover:border-primary hover:text-black transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
       >
-        {sending ? "Sending…" : "Send message"}
+        {sending ? t("contact.form.sending") : t("contact.form.send")}
       </button>
     </form>
   );

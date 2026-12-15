@@ -7,10 +7,12 @@ import { useEffect, useRef } from 'react';
 import Section2 from './Section2';
 import Image from 'next/image';
 import WorkGrid from '@/components/Works/WorkGrid';
+import { useTranslation } from 'react-i18next';
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Section1() {
+  const { t } = useTranslation();
   const scrollRef = useRef<HTMLDivElement>(null);
   const screenWidth = window.innerWidth;
   useEffect(() => { }, [screenWidth])
@@ -79,7 +81,7 @@ export default function Section1() {
       <div className='h-full w-full overflow-hidden'>
         <div className='absolute left-1/2 -translate-x-1/2 bg-[#0b0913] pt-20 h-[2500px]'>
           <div className="sticky top-1/2 -translate-y-1/2 flex items-center justify-center">
-            <p className="text-5xl md:text-6xl lg:text-7xl text-center text-white sm:min-w-[600px]">WE MAKE BRANDS <br /> UNSKIPPABLE</p>
+            <p className="text-5xl md:text-6xl lg:text-7xl text-center text-white sm:min-w-[600px]">{t('home.tagline1')} <br /> {t('home.tagline2')}</p>
           </div>
           <div className='absolute h-[1000px] w-full bg-linear-to-t from-[#0b0913] via-[#0b0913] to-white/0 bottom-0'></div>
         </div>
@@ -110,7 +112,7 @@ export default function Section1() {
           </div>
 
         </div>
-        <div className="app relative h-screen overflow-hidden" ref={scrollRef}>
+        <div dir="ltr" className="app relative h-screen overflow-hidden" ref={scrollRef}>
           <div className="box-scroll w-fit flex gap-10 justify-center">
 
             {/* 1 - Game of Games - Radiant */}
@@ -127,10 +129,10 @@ export default function Section1() {
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
-              <div className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">Game of Games</p>
+              <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
+                <p className="text-sm font-semibold">{t('home.kinds.game')}</p>
                 <p className="text-2xl font-extrabold">Radiant</p>
-                <span className="text-xs opacity-80">Coming Soon</span>
+                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
               </div>
             </div>
 
@@ -148,10 +150,10 @@ export default function Section1() {
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
-              <div className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">NFT Collection</p>
+              <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
+                <p className="text-sm font-semibold">{t('home.kinds.nft')}</p>
                 <p className="text-2xl font-extrabold">Zigma</p>
-                <span className="text-xs opacity-80">Coming Soon</span>
+                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
               </div>
             </div>
 
@@ -169,10 +171,10 @@ export default function Section1() {
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
-              <div className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">Metagame Portal</p>
+              <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
+                <p className="text-sm font-semibold">{t('home.kinds.portal')}</p>
                 <p className="text-2xl font-extrabold">Nexus</p>
-                <span className="text-xs opacity-80">Coming Soon</span>
+                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
               </div>
             </div>
 
@@ -190,10 +192,10 @@ export default function Section1() {
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
-              <div className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">AI Agent</p>
+              <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
+                <p className="text-sm font-semibold">{t('home.kinds.ai')}</p>
                 <p className="text-2xl font-extrabold">Azul</p>
-                <span className="text-xs opacity-80">Coming Soon</span>
+                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
               </div>
             </div>
 

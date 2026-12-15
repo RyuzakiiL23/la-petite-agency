@@ -1,21 +1,24 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import NavButtons from "../utils/NavButtons";
 import { FaGithub } from "react-icons/fa6";
+import { getT } from "@/lib/i18n/server";
 
-export default function Footer() {
+export default async function Footer() {
+  const { t } = await getT();
+  const [copyBefore, copyAfter] = t("footer.copyright", { brand: "\u0000" }).split("\u0000");
   return (
     <footer className="border-t-2 md:p-10 rounded-2xl border-white text-white relative py-14">
       <div className="container px-4 md:px-0 mx-auto flex flex-col md:justify-between gap-8">
         {/* Navigation Links */}
         <nav className="flex flex-col md:flex-row gap-6">
           {[
-            { name: "WEB SITES", href: "/websites" },
-            { name: "DESIGNS", href: "/designs" },
-            { name: "BRANDING", href: "/branding" },
-            { name: "SERVICES", href: "/services" },
-            { name: "ABOUT US", href: "/about" },
-            { name: "CONTACT", href: "/contact" },
+            { name: t("nav.websites"), href: "/websites" },
+            { name: t("nav.designs"), href: "/designs" },
+            { name: t("nav.branding"), href: "/branding" },
+            { name: t("nav.services"), href: "/services" },
+            { name: t("nav.about"), href: "/about" },
+            { name: t("nav.contact"), href: "/contact" },
           ].map((link) => (
             <li key={link.name} className="flex items-center gap-2 text-3xl">
               <Link href={link.href} >
@@ -33,8 +36,8 @@ export default function Footer() {
         {/* Social Links */}
         <ul className="flex items-center gap-4 text-xl ">
           {[
-            { label: "Omar on GitHub", href: "https://github.com/RyuzakiiL23" },
-            { label: "Hamza on GitHub", href: "https://github.com/hamza-25" },
+            { label: t("footer.githubOmar"), href: "https://github.com/RyuzakiiL23" },
+            { label: t("footer.githubHamza"), href: "https://github.com/hamza-25" },
           ].map((s) => (
             <li key={s.href}>
               <Link
@@ -53,7 +56,7 @@ export default function Footer() {
         <Link href="/">
           <Image
             src="/images/LogoDark.png"
-            alt="La Petite Agency logo"
+            alt={t("nav.logoAlt")}
             width={135}
             height={40}
           />
@@ -64,16 +67,20 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="container px-4 md:px-0 mx-auto mt-6 flex flex-col md:flex-row  justify-between gap-4 pt-4 text-sm">
-        <p>© Copyright La petite Agency 2026, part of <span className="font-bold">Matjarify</span> Project.</p>
+        <p>
+          {copyBefore}
+          <span className="font-bold">Matjarify</span>
+          {copyAfter}
+        </p>
         <div className="flex items-center gap-4">
           <Link href="/terms-of-use" className="hover:underline">
-            Terms of Use
+            {t("footer.terms")}
           </Link>
           <Link href="/cookies-policy" className="hover:underline">
-            Cookies policy
+            {t("footer.cookies")}
           </Link>
           <Link href="/privacy-policy" className="hover:underline">
-            Privacy Policy
+            {t("footer.privacy")}
           </Link>
         </div>
       </div>

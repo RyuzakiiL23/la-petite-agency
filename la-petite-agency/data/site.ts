@@ -8,29 +8,9 @@ export const site = {
 };
 
 export const services = [
-  {
-    title: "Websites",
-    href: "/websites",
-    text: "Fast, responsive sites built with Next.js, from marketing pages to full stores.",
-    items: ["Design to code", "E-commerce", "Animation and 3D", "SEO and performance"],
-  },
-  {
-    title: "Designs",
-    href: "/designs",
-    text: "Interfaces and design systems that stay consistent as the product grows.",
-    items: ["UI and UX design", "Dashboards", "Prototypes", "Design systems"],
-  },
-  {
-    title: "Branding",
-    href: "/branding",
-    text: "Identities that make a small brand impossible to skip.",
-    items: ["Logo and identity", "Visual language", "Brand guidelines", "Social assets"],
-  },
-];
+  { key: "websites", href: "/websites" },
+  { key: "designs", href: "/designs" },
+  { key: "branding", href: "/branding" },
+] as const;
 
-export const steps = [
-  { title: "Discover", text: "We learn your goals, audience and constraints." },
-  { title: "Design", text: "Concepts, then refined screens you can react to." },
-  { title: "Build", text: "Production-ready code with motion and polish." },
-  { title: "Launch", text: "Testing, handover and support after go-live." },
-];
+export const steps = ["discover", "design", "build", "launch"] as const;

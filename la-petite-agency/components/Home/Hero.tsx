@@ -32,6 +32,7 @@ export default function Hero() {
   return (
     <div
       ref={containerRef}
+      dir="ltr"
       className='flex flex-col mx-auto text-7xl md:text-9xl mt-30 font-bold overflow-hidden'
     >
       <div className="hero-line text-white">That</div>
