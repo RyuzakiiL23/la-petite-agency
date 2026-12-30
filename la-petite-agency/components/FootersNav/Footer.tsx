@@ -1,11 +1,14 @@
+"use client";
+
 import Image from "next/image";
 import Link from "@/components/LocaleLink";
 import NavButtons from "../utils/NavButtons";
 import { FaGithub } from "react-icons/fa6";
-import { getT } from "@/lib/i18n/server";
+import LanguageSwitcher from "../LanguageSwitcher";
+import { useTranslation } from "react-i18next";
 
-export default async function Footer() {
-  const { t } = await getT();
+export default function Footer() {
+  const { t } = useTranslation();
   const [copyBefore, copyAfter] = t("footer.copyright", { brand: "\u0000" }).split("\u0000");
   return (
     <footer className="border-t-2 md:p-10 rounded-2xl border-white text-white relative py-14">
@@ -28,6 +31,7 @@ export default async function Footer() {
             </li>
           ))}
         </nav>
+        <LanguageSwitcher className="self-start" />
       </div>
 
       <div className="w-full border-b container mx-auto my-6"></div>

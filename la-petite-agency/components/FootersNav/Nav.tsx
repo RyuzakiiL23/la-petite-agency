@@ -40,7 +40,7 @@ export default function Nav() {
             height={140}
           />
         </Link>
-        <LanguageSwitcher className="absolute top-4 right-[88px] md:top-10 md:right-[112px] z-50 h-14" />
+        <LanguageSwitcher className="absolute top-4 right-[88px] md:top-10 md:right-[112px] z-50" />
         <Sheet>
           <SheetTrigger asChild>
             <Button
@@ -55,7 +55,14 @@ export default function Nav() {
               <FaBars />
             </Button>
           </SheetTrigger>
-          <SheetContent>
+          {/* Focus the panel, not the first button (a language), when it opens. */}
+          <SheetContent
+            className="outline-none"
+            onOpenAutoFocus={(e) => {
+              e.preventDefault();
+              (e.currentTarget as HTMLElement).focus();
+            }}
+          >
             <SheetHeader>
               <SheetTitle></SheetTitle>
               <SheetDescription></SheetDescription>
@@ -96,6 +103,8 @@ export default function Nav() {
                   <NavButtons tx={t("nav.contact")} iconSize="text-2xl" />
                 </Link>
               </SheetClose>
+              <div className="w-4/5 border-t border-[#332E4D]/30" />
+              <LanguageSwitcher tone="coral" className="self-start" />
             </div>
           </SheetContent>
         </Sheet>
