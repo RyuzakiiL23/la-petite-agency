@@ -12,6 +12,9 @@ import { useTranslation } from 'react-i18next';
 
 gsap.registerPlugin(ScrollTrigger);
 
+// Second of each card's video shown while it is not hovered, by card number.
+const restFrame: Record<number, number> = { 1: 34, 2: 2, 3: 1 };
+
 export default function Section1() {
   const { t } = useTranslation();
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -49,12 +52,13 @@ export default function Section1() {
   const videosRef = useRef<(HTMLVideoElement | null)[]>([]);
 
   const handleMouseEnter = (index: number) => {
+    if (restFrame[index]) videosRef.current[index]!.currentTime = 0;
     videosRef.current[index]?.play();
   };
 
   const handleMouseLeave = (index: number) => {
     videosRef.current[index]?.pause();
-    videosRef.current[index]!.currentTime = 0; // rewind to start
+    videosRef.current[index]!.currentTime = restFrame[index] ?? 0; // back to the resting frame
   };
 
   // Regular animation (runs immediately)
@@ -125,7 +129,8 @@ export default function Section1() {
             >
               <video
                 ref={(el) => { videosRef.current[1] = el; }}
-                src="/videos/matjarify-vertical-web.mp4"
+                src={`/videos/matjarify-vertical-web.mp4#t=${restFrame[1]}`}
+                preload="metadata"
                 loop
                 muted
                 playsInline
@@ -147,7 +152,8 @@ export default function Section1() {
             >
               <video
                 ref={(el) => { videosRef.current[2] = el; }}
-                src="/videos/verdant-vertical-web.mp4"
+                src={`/videos/verdant-vertical-web.mp4#t=${restFrame[2]}`}
+                preload="metadata"
                 loop
                 muted
                 playsInline
@@ -169,7 +175,8 @@ export default function Section1() {
             >
               <video
                 ref={(el) => { videosRef.current[3] = el; }}
-                src="/videos/equibest-vertical-web.mp4"
+                src={`/videos/equibest-vertical-web.mp4#t=${restFrame[3]}`}
+                preload="metadata"
                 loop
                 muted
                 playsInline
