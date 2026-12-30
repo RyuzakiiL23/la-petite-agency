@@ -115,7 +115,7 @@ export default function Section1() {
         <div dir="ltr" className="app relative h-screen overflow-hidden" ref={scrollRef}>
           <div className="box-scroll w-fit flex gap-10 justify-center">
 
-            {/* 1 - Game of Games - Radiant */}
+            {/* 1 - Branding - Matjarify */}
             <div
               className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(1)}
@@ -123,20 +123,20 @@ export default function Section1() {
             >
               <video
                 ref={(el) => { videosRef.current[1] = el; }}
-                src="https://a.storyblok.com/f/271652/x/b395be3161/radiant_desktop_bottom_v9.mp4"
+                src="/videos/matjarify-vertical-web.mp4"
                 loop
                 muted
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
               <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">{t('home.kinds.game')}</p>
-                <p className="text-2xl font-extrabold">Radiant</p>
-                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
+                <p className="text-sm font-semibold">{t('home.kinds.branding')}</p>
+                <p className="text-2xl font-extrabold">Matjarify</p>
+                <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
             </div>
 
-            {/* 2 - NFT Collection - Zigma */}
+            {/* 2 - Design - Verdant */}
             <div
               className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[46vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(2)}
@@ -144,20 +144,20 @@ export default function Section1() {
             >
               <video
                 ref={(el) => { videosRef.current[2] = el; }}
-                src=" https://a.storyblok.com/f/271652/x/46ac7748df/zigma_desktop_bottom-lg.mp4"
+                src="/videos/verdant-vertical-web.mp4"
                 loop
                 muted
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
               <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">{t('home.kinds.nft')}</p>
-                <p className="text-2xl font-extrabold">Zigma</p>
-                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
+                <p className="text-sm font-semibold">{t('home.kinds.design')}</p>
+                <p className="text-2xl font-extrabold">Verdant</p>
+                <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
             </div>
 
-            {/* 3 - Metagame Portal - Nexus */}
+            {/* 3 - Website - Equibest */}
             <div
               className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(3)}
@@ -165,16 +165,16 @@ export default function Section1() {
             >
               <video
                 ref={(el) => { videosRef.current[3] = el; }}
-                src="https://a.storyblok.com/f/271652/x/11d17389bc/zoltan_desktop_bottom-lg.mp4"
+                src="/videos/equibest-vertical-web.mp4"
                 loop
                 muted
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
               <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">{t('home.kinds.portal')}</p>
-                <p className="text-2xl font-extrabold">Nexus</p>
-                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
+                <p className="text-sm font-semibold">{t('home.kinds.website')}</p>
+                <p className="text-2xl font-extrabold">Equibest</p>
+                <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
             </div>
 

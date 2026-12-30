@@ -37,10 +37,11 @@
     "tagline1": "WE MAKE BRANDS",
     "tagline2": "UNSKIPPABLE",
     "comingSoon": "Coming Soon",
+    "createdBy": "Created by La Petite Agency",
     "kinds": {
-      "game": "Game of Games",
-      "nft": "NFT Collection",
-      "portal": "Metagame Portal",
+      "branding": "Branding",
+      "design": "Design",
+      "website": "Website",
       "ai": "AI Agent"
     }
   },

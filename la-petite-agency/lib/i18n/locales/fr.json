@@ -37,10 +37,11 @@
     "tagline1": "NOUS RENDONS LES MARQUES",
     "tagline2": "IMPOSSIBLES À IGNORER",
     "comingSoon": "Bientôt disponible",
+    "createdBy": "Créé par La Petite Agency",
     "kinds": {
-      "game": "Jeu des jeux",
-      "nft": "Collection NFT",
-      "portal": "Portail Metagame",
+      "branding": "Branding",
+      "design": "Design",
+      "website": "Site web",
       "ai": "Agent IA"
     }
   },
