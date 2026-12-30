@@ -23,10 +23,17 @@ export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 10);
+    // Desktop scrolls the window, touch screens scroll #app-scroll.
+    const scroller = document.getElementById("app-scroll");
+    const onScroll = () =>
+      setScrolled(window.scrollY + (scroller?.scrollTop ?? 0) > 10);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    scroller?.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      scroller?.removeEventListener("scroll", onScroll);
+    };
   }, []);
 
   return (

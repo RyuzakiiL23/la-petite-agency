@@ -179,3 +179,21 @@ html[lang="ar"] [class*="leading-["] {
 html[lang="ar"] .italic {
   font-style: normal;
 }
+
+/* Touch screens: the page itself never scrolls, so the browser's address bar
+   stays put and the viewport is not resized in the middle of an animation. */
+@media (pointer: coarse) {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  #app-scroll {
+    position: relative;
+    height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+}

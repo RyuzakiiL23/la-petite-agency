@@ -6,9 +6,15 @@ export default function HomeLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <>
-      <Nav />
-      {children}
-      <Footer />
+      {/* Scrolls in place of the page on touch screens, see globals.css */}
+      <div id="app-scroll">
+        {/* Auto height, so h-full inside does not mean one screen tall */}
+        <div className="relative">
+          <Nav />
+          {children}
+          <Footer />
+        </div>
+      </div>
     </>
   );
 }

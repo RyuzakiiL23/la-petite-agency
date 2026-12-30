@@ -26,6 +26,7 @@ export default function Section1() {
     if (!scrollRef.current) return;
 
     const boxes = gsap.utils.toArray<HTMLElement>(scrollRef.current.querySelectorAll('.box-scroll'));
+    const scroller = window.matchMedia('(pointer: coarse)').matches ? '#app-scroll' : window;
 
     boxes.forEach((box) => {
       gsap.fromTo(
@@ -35,11 +36,11 @@ export default function Section1() {
           x: screenWidth > 1000 ? -screenWidth : 4 * -screenWidth, // End: completely off-screen to the left
           ease: 'none', // Keep it linear for smooth scroll
           scrollTrigger: {
-            trigger: box,
-            start: 'center center', // start when box enters from bottom
+            scroller,
+            trigger: box.parentElement, // the box itself is held in place by CSS sticky
+            start: 'top 20%', // where the 60vh box is centred
             end: '+=2000', // end after scrolling 2000px
             scrub: true,
-            pin: true, // Pin the box during the scroll
           },
         }
       );
@@ -50,6 +51,30 @@ export default function Section1() {
   }, []);
 
   const videosRef = useRef<(HTMLVideoElement | null)[]>([]);
+
+  // Touch screens have no hover: play the card that is in the middle of the screen.
+  useEffect(() => {
+    if (!window.matchMedia('(hover: none)').matches) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(({ target, isIntersecting }) => {
+          const video = target as HTMLVideoElement;
+          const index = videosRef.current.indexOf(video);
+          if (isIntersecting) {
+            if (restFrame[index]) video.currentTime = 0;
+            video.play().catch(() => { }); // refused in battery saver mode
+          } else if (!video.paused) {
+            video.pause();
+            video.currentTime = restFrame[index] ?? 0;
+          }
+        });
+      },
+      { rootMargin: '0px -49% 0px -49%' }, // a thin strip down the centre
+    );
+    videosRef.current.forEach((video) => video && observer.observe(video));
+    return () => observer.disconnect();
+  }, []);
 
   const handleMouseEnter = (index: number) => {
     if (restFrame[index]) videosRef.current[index]!.currentTime = 0;
@@ -83,7 +108,7 @@ export default function Section1() {
       </div> */}
 
       {/* Scroll animation */}
-      <div className='h-full w-full overflow-hidden'>
+      <div className='h-full w-full overflow-x-clip'>
         <div className='absolute left-1/2 -translate-x-1/2 bg-[#0b0913] pt-20 h-[2500px]'>
           <div className="sticky top-1/2 -translate-y-1/2 flex items-center justify-center">
             <p className="text-5xl md:text-6xl lg:text-7xl text-center text-white sm:min-w-[600px]">{t('home.tagline1')} <br /> {t('home.tagline2')}</p>
@@ -117,8 +142,10 @@ export default function Section1() {
           </div>
 
         </div>
-        <div dir="ltr" className="app relative h-screen overflow-hidden" ref={scrollRef}>
-          <div className="box-scroll w-fit flex gap-10 justify-center">
+        <div dir="ltr" className="app relative h-screen overflow-x-clip" ref={scrollRef}>
+          {/* Card height plus the 2000px it stays on screen */}
+          <div className="h-[calc(60vh+2000px)]">
+          <div className="box-scroll sticky top-[20vh] w-fit flex gap-10 justify-center">
 
             {/* 1 - Branding - Matjarify */}
             <Link
@@ -210,6 +237,7 @@ export default function Section1() {
               </div>
             </div>
 
+          </div>
           </div>
         </div>
         <Section2 />
