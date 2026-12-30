@@ -40,7 +40,6 @@ export default function Nav() {
             height={140}
           />
         </Link>
-        <LanguageSwitcher className="absolute top-4 right-[88px] md:top-10 md:right-[112px] z-50" />
         <Sheet>
           <SheetTrigger asChild>
             <Button

@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "@/components/LocaleLink";
 import NavButtons from "../utils/NavButtons";
 import { FaGithub } from "react-icons/fa6";
-import LanguageSwitcher from "../LanguageSwitcher";
 import { useTranslation } from "react-i18next";
 
 export default function Footer() {
@@ -31,7 +30,6 @@ export default function Footer() {
             </li>
           ))}
         </nav>
-        <LanguageSwitcher className="self-start" />
       </div>
 
       <div className="w-full border-b container mx-auto my-6"></div>
