@@ -25,6 +25,10 @@
   "lang": {
     "label": "Langue"
   },
+  "film": {
+    "soundOn": "Activer le son",
+    "soundOff": "Couper le son"
+  },
   "footer": {
     "copyright": "© Copyright La Petite Agency 2026, un projet {{brand}}.",
     "terms": "Conditions d'utilisation",

@@ -5,6 +5,7 @@ import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/all';
 import { useEffect, useRef } from 'react';
 import Section2 from './Section2';
+import Link from '@/components/LocaleLink';
 import Image from 'next/image';
 import WorkGrid from '@/components/Works/WorkGrid';
 import { useTranslation } from 'react-i18next';
@@ -116,8 +117,9 @@ export default function Section1() {
           <div className="box-scroll w-fit flex gap-10 justify-center">
 
             {/* 1 - Branding - Matjarify */}
-            <div
-              className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
+            <Link
+              href="/branding"
+              className="block border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(1)}
               onMouseLeave={() => handleMouseLeave(1)}
             >
@@ -134,11 +136,12 @@ export default function Section1() {
                 <p className="text-2xl font-extrabold">Matjarify</p>
                 <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
-            </div>
+            </Link>
 
             {/* 2 - Design - Verdant */}
-            <div
-              className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[46vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
+            <Link
+              href="/designs"
+              className="block border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[46vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(2)}
               onMouseLeave={() => handleMouseLeave(2)}
             >
@@ -155,11 +158,12 @@ export default function Section1() {
                 <p className="text-2xl font-extrabold">Verdant</p>
                 <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
-            </div>
+            </Link>
 
             {/* 3 - Website - Equibest */}
-            <div
-              className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
+            <Link
+              href="/websites"
+              className="block border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(3)}
               onMouseLeave={() => handleMouseLeave(3)}
             >
@@ -176,7 +180,7 @@ export default function Section1() {
                 <p className="text-2xl font-extrabold">Equibest</p>
                 <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
-            </div>
+            </Link>
 
             {/* 4 - AI Agent - Azul */}
             <div
