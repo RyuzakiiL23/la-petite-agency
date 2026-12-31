@@ -40,12 +40,14 @@ export default async function WorkDetail({ work: rawWork }: { work: WorkItem }) 
             </h2>
             <p className="text-gray-300 text-lg leading-relaxed">{challenge}</p>
           </div>
-          <div className="relative h-[400px] rounded-2xl overflow-hidden">
+          <div className="relative w-full rounded-2xl overflow-hidden">
             <Image
               src={image.challenge[0]}
               alt={t("works.detail.challengeAlt")}
-              fill
-              className="object-cover hover:scale-105 transition-transform duration-700"
+              width={1920}
+              height={1080}
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="w-full h-auto block hover:scale-105 transition-transform duration-700"
             />
           </div>
         </section>
@@ -62,17 +64,19 @@ export default async function WorkDetail({ work: rawWork }: { work: WorkItem }) 
           </div>
 
           {/* Only using result images for the work section */}
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 gap-6 items-start">
             {image.work.map((img, index) => (
               <div
                 key={index}
-                className="relative h-[400px] rounded-xl overflow-hidden group"
+                className="relative w-full rounded-xl overflow-hidden group"
               >
                 <Image
                   src={img}
                   alt={t("works.detail.workAlt", { n: index + 1 })}
-                  fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                  width={1920}
+                  height={1080}
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="w-full h-auto block group-hover:scale-110 transition-transform duration-700"
                 />
               </div>
             ))}
