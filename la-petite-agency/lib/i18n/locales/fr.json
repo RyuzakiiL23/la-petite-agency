@@ -1,7 +1,9 @@
 {
   "meta": {
+    "hostingDescription": "Comment La Petite Agency met votre site en ligne et l’héberge, étape par étape.",
     "description": "La Petite Agency conçoit des sites web, des interfaces et des marques impossibles à ignorer.",
     "titles": {
+      "hosting": "Déploiement et hébergement",
       "services": "Services",
       "contact": "Contact",
       "about": "À propos",
@@ -13,6 +15,7 @@
     "aboutDescription": "Découvrez l'équipe derrière La Petite Agency : un petit studio qui conçoit et développe des sites web, des interfaces et des marques impossibles à ignorer."
   },
   "nav": {
+    "hosting": "HÉBERGEMENT",
     "websites": "SITES WEB",
     "designs": "DESIGNS",
     "branding": "BRANDING",
@@ -42,7 +45,9 @@
     "tagline2": "IMPOSSIBLES À IGNORER",
     "comingSoon": "Bientôt disponible",
     "createdBy": "Créé par La Petite Agency",
+    "deployTitle": "Processus d’hébergement",
     "kinds": {
+      "deploying": "Déploiement",
       "branding": "Branding",
       "design": "Design",
       "website": "Site web",
@@ -118,6 +123,7 @@
     }
   },
   "services": {
+    "hosting": { "title": "Déploiement et hébergement", "text": "Nous mettons votre site en ligne, le protégeons et aidons les gens à le trouver. Découvrez comment, étape par étape." },
     "heading": "Services",
     "intro": "Trois choses, bien faites. Choisissez-en une ou combinez-les.",
     "list": {
@@ -262,5 +268,70 @@
         { "heading": "Vos droits", "body": "Vous pouvez à tout moment nous demander d'accéder aux données personnelles que nous détenons à votre sujet, de les corriger ou de les supprimer, via la page de contact." }
       ]
     }
+  },
+  "hosting": {
+    "label": "/ DÉPLOIEMENT ET HÉBERGEMENT",
+    "heading": "De notre ordinateur",
+    "accent": "au monde entier.",
+    "intro": "Votre site est construit. Voici comment nous le mettons en ligne, le protégeons et aidons les gens à le trouver, en neuf étapes.",
+    "closing": "Rapide. Sûr.",
+    "closingAccent": "Partout.",
+    "steps": [
+      {
+        "tool": "Notre ordinateur",
+        "title": "Le site est prêt",
+        "text": "Il est terminé, mais nous sommes les seuls à le voir.",
+        "alt": "Un site terminé ouvert sur un ordinateur portable"
+      },
+      {
+        "tool": "GitHub",
+        "title": "Chaque version est conservée",
+        "text": "Nous pouvons revenir à une version précédente en cas de besoin.",
+        "alt": "L’historique des versions enregistrées d’un site"
+      },
+      {
+        "tool": "GitHub Actions + Docker",
+        "title": "Un envoi, et il part tout seul",
+        "text": "Nous envoyons le code une fois. Il est mis en boîte et livré automatiquement : enregistré, récupéré, emballé, expédié.",
+        "alt": "Les étapes automatiques qui mettent le site en boîte et l’expédient"
+      },
+      {
+        "tool": "SSH + Pare-feu",
+        "title": "Nous seuls pouvons entrer",
+        "text": "Le pare-feu bloque les inconnus. La clé SSH n’ouvre que pour nous.",
+        "alt": "Un pare-feu et une clé SSH qui protègent le serveur"
+      },
+      {
+        "tool": "Serveur Linux",
+        "title": "Une maison pour votre site",
+        "text": "Hébergé chez AWS ou NindoHost.",
+        "alt": "Le serveur qui héberge le site"
+      },
+      {
+        "tool": "Nginx",
+        "title": "Des pages rapides",
+        "text": "Nginx envoie chaque page au visiteur.",
+        "alt": "Nginx qui envoie les pages aux visiteurs"
+      },
+      {
+        "tool": "Domaine + SSL",
+        "title": "Une adresse sûre",
+        "text": "Votre propre nom, avec https et le cadenas.",
+        "alt": "Un cadenas au-dessus d’une adresse web d’exemple commençant par https"
+      },
+      {
+        "tool": "En ligne",
+        "title": "Accessible de partout",
+        "text": "Sur téléphone et sur ordinateur.",
+        "alt": "Le site affiché sur un téléphone et un ordinateur"
+      },
+      {
+        "tool": "Google Search Console + SEO",
+        "title": "Facile à trouver",
+        "text": "Nous envoyons le plan du site à Google et donnons un titre clair à chaque page.",
+        "alt": "Une page de recherche montrant un site parmi les résultats",
+        "note": "Illustration, pas une promesse de classement."
+      }
+    ]
   }
 }

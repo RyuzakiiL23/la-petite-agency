@@ -13,7 +13,7 @@ import { useTranslation } from 'react-i18next';
 gsap.registerPlugin(ScrollTrigger);
 
 // Second of each card's video shown while it is not hovered, by card number.
-const restFrame: Record<number, number> = { 1: 34, 2: 2, 3: 1 };
+const restFrame: Record<number, number> = { 1: 34, 2: 2, 3: 1, 4: 9 };
 
 export default function Section1() {
   const { t } = useTranslation();
@@ -216,26 +216,28 @@ export default function Section1() {
               </div>
             </Link>
 
-            {/* 4 - AI Agent - Azul */}
-            <div
-              className="border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
+            {/* 4 - Deploying and hosting */}
+            <Link
+              href="/hosting"
+              className="block border border-primary h-[60vh] w-[35vh] rounded-xl overflow-hidden hover:w-[45vh] hover:scale-y-110 transition-all ease-out duration-300 flex-none cursor-pointer relative"
               onMouseEnter={() => handleMouseEnter(4)}
               onMouseLeave={() => handleMouseLeave(4)}
             >
               <video
                 ref={(el) => { videosRef.current[4] = el; }}
-                src=" https://a.storyblok.com/f/271652/x/07fe87b7cb/spectre_desktop_bottom-lg.mp4"
+                src={`/videos/deploy-vertical-web.mp4#t=${restFrame[4]}`}
+                preload="metadata"
                 loop
                 muted
                 playsInline
                 className="w-full h-full object-cover"
               ></video>
-              <div dir="auto" className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/70 to-transparent w-full">
-                <p className="text-sm font-semibold">{t('home.kinds.ai')}</p>
-                <p className="text-2xl font-extrabold">Azul</p>
-                <span className="text-xs opacity-80">{t('home.comingSoon')}</span>
+              <div dir="auto" className="absolute bottom-0 left-0 p-4 pt-16 text-white bg-gradient-to-t from-black from-40% via-black/80 via-65% to-transparent w-full">
+                <p className="text-sm font-semibold">{t('home.kinds.deploying')}</p>
+                <p className="text-2xl font-extrabold">{t('home.deployTitle')}</p>
+                <span className="text-xs opacity-80">{t('home.createdBy')}</span>
               </div>
-            </div>
+            </Link>
 
           </div>
           </div>

@@ -19,6 +19,7 @@ export default function Footer() {
             { name: t("nav.designs"), href: "/designs" },
             { name: t("nav.branding"), href: "/branding" },
             { name: t("nav.services"), href: "/services" },
+            { name: t("nav.hosting"), href: "/hosting" },
             { name: t("nav.about"), href: "/about" },
             { name: t("nav.contact"), href: "/contact" },
           ].map((link) => (

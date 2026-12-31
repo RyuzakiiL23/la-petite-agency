@@ -1,7 +1,9 @@
 {
   "meta": {
+    "hostingDescription": "How La Petite Agency puts your website online and hosts it, step by step.",
     "description": "La Petite Agency designs websites, interfaces and brands that are unskippable.",
     "titles": {
+      "hosting": "Deploying & Hosting",
       "services": "Services",
       "contact": "Contact",
       "about": "About Us",
@@ -13,6 +15,7 @@
     "aboutDescription": "Meet the team behind La Petite Agency: a small studio designing and building websites, interfaces and brands that are impossible to skip."
   },
   "nav": {
+    "hosting": "HOSTING",
     "websites": "WEB SITES",
     "designs": "DESIGNS",
     "branding": "BRANDING",
@@ -42,7 +45,9 @@
     "tagline2": "UNSKIPPABLE",
     "comingSoon": "Coming Soon",
     "createdBy": "Created by La Petite Agency",
+    "deployTitle": "Hosting process",
     "kinds": {
+      "deploying": "Deploying",
       "branding": "Branding",
       "design": "Design",
       "website": "Website",
@@ -118,6 +123,7 @@
     }
   },
   "services": {
+    "hosting": { "title": "Deploying & hosting", "text": "We put your site online, keep it safe and help people find it. See how we do it, step by step." },
     "heading": "Services",
     "intro": "Three things, done well. Pick one or combine them.",
     "list": {
@@ -262,5 +268,70 @@
         { "heading": "Your rights", "body": "You can ask us to access, correct or delete the personal data we hold about you at any time via the contact page." }
       ]
     }
+  },
+  "hosting": {
+    "label": "/ DEPLOYING & HOSTING",
+    "heading": "From our computer",
+    "accent": "to everywhere.",
+    "intro": "Your site is built. Here is how we put it online, keep it safe and help people find it, in nine steps.",
+    "closing": "Fast. Safe.",
+    "closingAccent": "Everywhere.",
+    "steps": [
+      {
+        "tool": "Our computer",
+        "title": "The site is ready",
+        "text": "It is finished, but only we can see it.",
+        "alt": "A finished website open on a laptop"
+      },
+      {
+        "tool": "GitHub",
+        "title": "Every version is saved",
+        "text": "We can go back to an earlier version when we need to.",
+        "alt": "The history of saved versions of a website"
+      },
+      {
+        "tool": "GitHub Actions + Docker",
+        "title": "One push. It ships itself",
+        "text": "We send the code once. It is packed in a box and shipped automatically: saved, collected, packed, shipped.",
+        "alt": "The automatic steps that pack the site in a box and ship it"
+      },
+      {
+        "tool": "SSH + Firewall",
+        "title": "Only we can get in",
+        "text": "The firewall keeps strangers out. The SSH key opens for us only.",
+        "alt": "A firewall and an SSH key protecting the server"
+      },
+      {
+        "tool": "Linux server",
+        "title": "A home for your site",
+        "text": "Hosted on AWS or NindoHost.",
+        "alt": "The server that hosts the website"
+      },
+      {
+        "tool": "Nginx",
+        "title": "Fast pages",
+        "text": "Nginx sends each page to the visitor.",
+        "alt": "Nginx sending pages to visitors"
+      },
+      {
+        "tool": "Domain + SSL",
+        "title": "A safe address",
+        "text": "Your own name, with https and the padlock.",
+        "alt": "A padlock above an example web address starting with https"
+      },
+      {
+        "tool": "Online",
+        "title": "Open from everywhere",
+        "text": "On phone and computer.",
+        "alt": "The website shown on a phone and a computer"
+      },
+      {
+        "tool": "Google Search Console + SEO",
+        "title": "Easy to find",
+        "text": "We send the site map to Google and give every page a clear title.",
+        "alt": "A search page showing a website among the results",
+        "note": "Illustration, not a ranking promise."
+      }
+    ]
   }
 }

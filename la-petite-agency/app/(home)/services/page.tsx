@@ -49,6 +49,17 @@ export default async function ServicesPage() {
         })}
       </div>
 
+      <Link
+        href="/hosting"
+        className="group mt-8 block rounded-2xl border border-white/20 p-8 hover:border-primary transition-colors"
+      >
+        <h2 className="text-3xl font-bold mb-3 flex items-center gap-3">
+          {t("services.hosting.title")}
+          <FaArrowRight className="rtl:-scale-x-100 text-xl opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+        </h2>
+        <p className="text-gray-300 max-w-2xl">{t("services.hosting.text")}</p>
+      </Link>
+
       <h2 className="text-4xl md:text-5xl font-bold mt-32 mb-10">{t("services.howWeWork")}</h2>
       <ol className="grid gap-8 md:grid-cols-4">
         {steps.map((p, i) => (

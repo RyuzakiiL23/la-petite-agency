@@ -99,6 +99,12 @@ export default function Nav() {
               </SheetClose>
               <div className="w-4/5 border-t border-[#332E4D]/30" />
               <SheetClose asChild>
+                <Link href="/hosting">
+                  <NavButtons tx={t("nav.hosting")} iconSize="text-2xl" />
+                </Link>
+              </SheetClose>
+              <div className="w-4/5 border-t border-[#332E4D]/30" />
+              <SheetClose asChild>
                 <Link href="/about">
                   <NavButtons tx={t("nav.about")} iconSize="text-2xl" />
                 </Link>
